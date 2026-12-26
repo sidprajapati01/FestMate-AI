@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deep-navy: #10152B;
+  --color-dark-indigo: #20264A;
+  --color-electric-blue: #6366F1;
+  --color-ai-accent: #8B5CF6;
+  --color-highlight-cyan: #22D3EE;
+  --color-on-highlight-cyan: #083344;
+  --color-emerald-brand: #10B981;
+  --color-amber-brand: #F59E0B;
+  --color-success: #059669;
+  --color-on-success: #1C1C1C;
+  --color-success-container: #D1FAE5;
+  --color-on-success-container: #064E3B;
+  --color-warning: #B45309;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FEF3C7;
+  --color-on-warning-container: #78350F;
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #410002;
+  --color-light-primary: #10152B;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #DDE1FF;
+  --color-light-on-primary-container: #10152B;
+  --color-light-secondary: #20264A;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #DEE0FF;
+  --color-light-on-secondary-container: #12183C;
+  --color-light-accent: #4F46E5;
+  --color-light-on-accent: #FFFFFF;
+  --color-light-accent-container: #E1E0FF;
+  --color-light-on-accent-container: #07006C;
+  --color-light-ai-violet: #7C3AED;
+  --color-light-on-ai-violet: #FFFFFF;
+  --color-light-ai-container: #F3E8FF;
+  --color-light-on-ai-container: #3B0764;
+  --color-light-surface: #F7F8FC;
+  --color-light-on-surface: #111827;
+  --color-light-on-surface-variant: #46464D;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F1F0F8;
+  --color-light-surface-container: #EFF1F5;
+  --color-light-surface-container-high: #E3E1EA;
+  --color-light-outline: #77767E;
+  --color-light-outline-variant: #C7C5CD;
+  --color-dark-primary: #DDE1FF;
+  --color-dark-on-primary: #10152B;
+  --color-dark-primary-container: #20264A;
+  --color-dark-on-primary-container: #DDE1FF;
+  --color-dark-secondary: #BEC4F1;
+  --color-dark-on-secondary: #12183C;
+  --color-dark-accent: #8083FF;
+  --color-dark-on-accent: #07006C;
+  --color-dark-ai-violet: #C4B5FD;
+  --color-dark-on-ai-violet: #2E1065;
+  --color-dark-surface: #0B1020;
+  --color-dark-on-surface: #F9FAFB;
+  --color-dark-on-surface-variant: #ABAAB2;
+  --color-dark-surface-container-lowest: #0B1020;
+  --color-dark-surface-container-low: #10152B;
+  --color-dark-surface-container: #151A30;
+  --color-dark-surface-container-high: #20264A;
+  --color-dark-outline: #8F9194;
+  --color-dark-outline-variant: #2A2F46;
+
+  --font-display: "Manrope", sans-serif;
+  --font-headline: "Manrope", sans-serif;
+  --font-title: "Inter", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Inter", sans-serif;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 24px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+    font-family: var(--font-body);
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-headline);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

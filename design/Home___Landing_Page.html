@@ -1,0 +1,576 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FestMate AI — Experience Your Festival Smarter with AI | eMUlate 2027</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="64c31f063f32b2af===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#10152B',
+        'dark-indigo': '#20264A',
+        'electric-blue': '#6366F1',
+        'ai-accent': '#8B5CF6',
+        'highlight-cyan': '#22D3EE',
+        'on-highlight-cyan': '#083344',
+        'emerald-brand': '#10B981',
+        'amber-brand': '#F59E0B',
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#064E3B',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'light-primary': '#10152B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DDE1FF',
+        'light-on-primary-container': '#10152B',
+        'light-secondary': '#20264A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DEE0FF',
+        'light-on-secondary-container': '#12183C',
+        'light-accent': '#4F46E5',
+        'light-on-accent': '#FFFFFF',
+        'light-accent-container': '#E1E0FF',
+        'light-on-accent-container': '#07006C',
+        'light-ai-violet': '#7C3AED',
+        'light-on-ai-violet': '#FFFFFF',
+        'light-ai-container': '#F3E8FF',
+        'light-on-ai-container': '#3B0764',
+        'light-surface': '#F7F8FC',
+        'light-on-surface': '#111827',
+        'light-on-surface-variant': '#46464D',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F0F8',
+        'light-surface-container': '#EFF1F5',
+        'light-surface-container-high': '#E3E1EA',
+        'light-outline': '#77767E',
+        'light-outline-variant': '#C7C5CD',
+        'dark-primary': '#DDE1FF',
+        'dark-on-primary': '#10152B',
+        'dark-primary-container': '#20264A',
+        'dark-on-primary-container': '#DDE1FF',
+        'dark-secondary': '#BEC4F1',
+        'dark-on-secondary': '#12183C',
+        'dark-accent': '#8083FF',
+        'dark-on-accent': '#07006C',
+        'dark-ai-violet': '#C4B5FD',
+        'dark-on-ai-violet': '#2E1065',
+        'dark-surface': '#0B1020',
+        'dark-on-surface': '#F9FAFB',
+        'dark-on-surface-variant': '#ABAAB2',
+        'dark-surface-container-lowest': '#0B1020',
+        'dark-surface-container-low': '#10152B',
+        'dark-surface-container': '#151A30',
+        'dark-surface-container-high': '#20264A',
+        'dark-outline': '#8F9194',
+        'dark-outline-variant': '#2A2F46',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.35px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- PUBLIC HEADER -->
+  <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+      <a href="#top" class="flex items-center gap-gutter-sm shrink-0">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-deep-navy text-highlight-cyan">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">auto_awesome</span>
+        </span>
+        <span class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-light-primary leading-none">FestMate AI</span>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">eMUlate 2027</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="#top" data-design-text-token="label-lg" class="font-body text-label-lg text-light-accent">Home</a>
+        <a href="../explore-events/ExploreEvents.html" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Explore Events</a>
+        <a href="#schedule-preview" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Schedule</a>
+        <a href="#venues" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Festival Map</a>
+        <a href="#how-it-works" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">About</a>
+        <a href="../ai-festmate-chat/AiFestmateChat.html" data-design-text-token="label-lg" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-ai-violet hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">smart_toy</span>
+          <span>AI Assistant</span>
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <a href="../student-dashboard/StudentDashboard.html" data-design-text-token="label-lg" class="hidden sm:inline-flex px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change font-body text-label-lg">Login</a>
+        <a href="../student-dashboard/StudentDashboard.html" data-design-text-token="label-lg" class="hidden sm:inline-flex px-gutter-md py-gutter-xs rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change font-body text-label-lg">Sign Up</a>
+        <a href="../explore-events/ExploreEvents.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded-md bg-light-accent text-light-on-accent hover:bg-light-secondary transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">Explore Fest</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="flex-1">
+    <!-- HERO SECTION -->
+    <section class="bg-deep-navy text-dark-on-surface border-b border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-section lg:py-16 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+          <div class="inline-flex w-fit items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-dark-indigo border border-dark-outline-variant">
+            <span class="w-2 h-2 rounded-full bg-highlight-cyan" aria-hidden="true"></span>
+            <span data-design-text-token="label-md" class="font-body text-label-md text-dark-primary">Marwadi University • eMUlate 2027 • Demo Preview</span>
+          </div>
+
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-dark-on-surface text-balance">
+            Experience Your Festival Smarter with AI
+          </h1>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant text-pretty max-w-prose">
+            Discover events, plan your festival journey, connect with opportunities, and get instant answers with your intelligent festival assistant.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <a href="../explore-events/ExploreEvents.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-md bg-light-accent text-light-on-accent hover:bg-light-secondary transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">Explore Events</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="../ai-festmate-chat/AiFestmateChat.html" data-component-id="button-ai" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-md bg-dark-indigo border border-dark-outline-variant text-dark-on-surface hover:bg-dark-surface-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md text-highlight-cyan" aria-hidden="true">auto_awesome</span>
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">Ask FestMate AI</span>
+            </a>
+          </div>
+
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+            Tagline: “Your Fest. Your AI. Your Experience.” • Sample data shown for eMUlate 2027 prototype.
+          </p>
+        </div>
+
+        <!-- HERO VISUAL COMPOSITION -->
+        <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <div class="sm:col-span-2 bg-dark-surface-container border border-dark-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="inline-flex items-center justify-center w-8 h-8 rounded-md bg-light-ai-violet text-light-on-ai-violet">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">smart_toy</span>
+                </span>
+                <div>
+                  <p data-design-text-token="title-md" class="font-body text-title-md text-dark-on-surface">FestMate AI Assistant</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Smart Discovery &amp; Conflict-Free Planning</p>
+                </div>
+              </div>
+              <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-dark-indigo text-highlight-cyan font-body text-label-sm">Preview UI</span>
+            </div>
+            <div class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Student: “Find AI &amp; coding events on Day 1 without time overlap.”</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">FestMate AI: Found 2 sample matches — AI Innovation Challenge (09:00 AM) and Competitive Coding Sprint (02:00 PM).</p>
+            </div>
+          </div>
+
+          <div class="bg-dark-surface-container border border-dark-outline-variant rounded-lg overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJ5cvh2LuRtLIoc-QfZFk30HrqrKsm0WWU_zk_hS2btX22tQbSB9VU8DhJ-pLkuV0IZHT19HxlTEY91IsDbnUSBKEotYbJSmVWpGyhMzLuMGFjr2IqDKKUVjFiSBUrpOQNIEL2AvDYOrI0uKJ66yL3E23iCxX5Gtryz0bh1AgySZl48MQiChu85Y4x2YcaJgbywiuk1rGDrMK9RYf1TaEMKi8W1olVSLlD4k-E0lle7h6SUJ-xg2-BG-uG" alt="Students collaborating at the AI Innovation Challenge" class="w-full h-32 object-cover" data-stitch-original-src="204cbee5c777c35c===../../images/event_ai_challenge.jpg">
+            <div class="p-gutter-md flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-body text-label-sm text-highlight-cyan">AI &amp; Data Science</span>
+              <p data-design-text-token="title-md" class="font-headline text-title-md text-dark-on-surface">AI Innovation Challenge</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant tabular-nums">Feb 18 • 09:00 AM • Main Auditorium</p>
+            </div>
+          </div>
+
+          <div class="bg-dark-surface-container border border-dark-outline-variant rounded-lg p-gutter-md flex flex-col justify-between gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-body text-label-md text-dark-on-surface">My Schedule Preview</span>
+              <span class="material-symbols-outlined text-title-lg text-emerald-brand" aria-hidden="true">event_available</span>
+            </div>
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="p-gutter-sm rounded-md bg-dark-surface-container-low border border-dark-outline-variant">
+                <p data-design-text-token="label-md" class="font-body text-label-md text-dark-on-surface">09:00 AM • AI Challenge</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Registered • Sample Slot</p>
+              </div>
+              <div class="p-gutter-sm rounded-md bg-dark-surface-container-low border border-dark-outline-variant">
+                <p data-design-text-token="label-md" class="font-body text-label-md text-dark-on-surface">02:00 PM • Coding Sprint</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">No Conflicts Detected</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FESTIVAL HIGHLIGHTS -->
+    <section class="bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-lg grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-lg text-light-accent" aria-hidden="true">category</span>
+          <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary">11+ Categories</span>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-lg text-light-accent" aria-hidden="true">campaign</span>
+          <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary">Live Festival Info</span>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-lg text-light-accent" aria-hidden="true">travel_explore</span>
+          <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary">Event Discovery</span>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-lg text-light-ai-violet" aria-hidden="true">recommend</span>
+          <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary">AI Recommendations</span>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-lg text-light-ai-violet" aria-hidden="true">smart_toy</span>
+          <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary">24/7 AI Assistant</span>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-lg text-success" aria-hidden="true">calendar_month</span>
+          <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary">Smart Schedules</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-section">
+      <div class="flex flex-col gap-gutter-sm mb-gutter-xl max-w-2xl">
+        <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-light-primary">Everything You Need for eMUlate 2027</h2>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">Built for students, event organizers, and university administrators on one unified platform.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm h-full">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-accent-container text-light-on-accent-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+          </span>
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">Smart Event Discovery</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Search events using natural language, department filters, skill level, and registration status.</p>
+        </article>
+
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm h-full">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-ai-container text-light-on-ai-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">auto_awesome</span>
+          </span>
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">AI Festival Assistant</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Ask FestMate AI about event rules, venue directions, eligibility, and team requirements.</p>
+        </article>
+
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm h-full">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-accent-container text-light-on-accent-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">event_note</span>
+          </span>
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">Personalized Festival Schedule</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Build your personal multi-day plan with automatic overlap and time-conflict indicators.</p>
+        </article>
+
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm h-full">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-success-container text-on-success-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">how_to_reg</span>
+          </span>
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">Event Registration</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Streamlined individual and team registration workflows with clear status tracking.</p>
+        </article>
+
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm h-full">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-ai-container text-light-on-ai-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">psychology</span>
+          </span>
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">Smart Recommendations</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Discover competitions and workshops matched to your department, skills, and interests.</p>
+        </article>
+
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm h-full">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-warning-container text-on-warning-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications_active</span>
+          </span>
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">Festival Updates</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Stay informed on venue updates, schedule reminders, and organizer announcements.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how-it-works" class="bg-light-surface-container-low border-y border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-section">
+        <div class="flex flex-col gap-gutter-sm mb-gutter-xl">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary">How FestMate AI Works</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Five simple steps from exploring eMUlate 2027 to enjoying your personalized campus festival.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-md">
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-accent">Step 1</span>
+            <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-primary">Explore the Festival</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Browse tracks, venues, and festival highlights without logging in.</p>
+          </div>
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-accent">Step 2</span>
+            <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-primary">Discover Events</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Filter by department, day, team size, or natural language query.</p>
+          </div>
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-ai-violet">Step 3</span>
+            <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-primary">Ask AI for Recommendations</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Get tailored suggestions based on your skills and free slots.</p>
+          </div>
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-accent">Step 4</span>
+            <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-primary">Register and Plan</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Submit your registration and lock in a conflict-free schedule.</p>
+          </div>
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-on-success-container">Step 5</span>
+            <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-primary">Enjoy Your Festival</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Navigate venues smoothly with reminders and live updates.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- UPCOMING EVENTS SECTION -->
+    <section id="schedule-preview" class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-section">
+      <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary">Upcoming Events (Sample Demo)</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Sample eMUlate 2027 events for prototype demonstration. Official university schedules will sync once published.</p>
+        </div>
+        <a href="../explore-events/ExploreEvents.html" data-design-text-token="label-lg" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-accent hover:underline">
+          <span>View All Events</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+        <!-- Event 1 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden shadow-sm flex flex-col justify-between h-full">
+          <div>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJ5cvh2LuRtLIoc-QfZFk30HrqrKsm0WWU_zk_hS2btX22tQbSB9VU8DhJ-pLkuV0IZHT19HxlTEY91IsDbnUSBKEotYbJSmVWpGyhMzLuMGFjr2IqDKKUVjFiSBUrpOQNIEL2AvDYOrI0uKJ66yL3E23iCxX5Gtryz0bh1AgySZl48MQiChu85Y4x2YcaJgbywiuk1rGDrMK9RYf1TaEMKi8W1olVSLlD4k-E0lle7h6SUJ-xg2-BG-uG" alt="AI Innovation Challenge" class="w-full h-40 object-cover" data-stitch-original-src="204cbee5c777c35c===../../images/event_ai_challenge.jpg">
+            <div class="p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-light-accent-container text-light-on-accent-container font-body text-label-sm">AI &amp; Data Science</span>
+                <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-body text-label-sm">Open</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-primary">AI Innovation Challenge</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Build an applied AI prototype solving campus challenges.</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Feb 18, 2027 • 09:00 AM • Main Auditorium</p>
+            </div>
+          </div>
+          <footer class="px-gutter-md py-gutter-sm bg-light-surface-container-low border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+            <a href="../explore-events/ExploreEvents.html" data-design-text-token="label-md" class="px-gutter-sm py-gutter-xs rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-body text-label-md">View Details</a>
+            <a href="../explore-events/ExploreEvents.html" data-design-text-token="label-md" class="px-gutter-md py-gutter-xs rounded-md bg-light-accent text-light-on-accent font-body text-label-md">Register</a>
+          </footer>
+        </article>
+
+        <!-- Event 2 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden shadow-sm flex flex-col justify-between h-full">
+          <div>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBNeQTKQISqR26fpRKu8_zl8-QsyM5iHGa-UBS9GZ3-QOXRdqoQZiXTEhVi8QhhBPM0GLMtp1xE01To6lQflRzbJj-CbWE4s3l8XFS3EkJKSbwWSqtX9GV9a8jh3SkjqbzePPHxa05OlSihKEvQY_yfzXLSa56dqON7H5_0y0DiK7pCIe2RuCvtD5G88Mj8agRrcQ85UWEEdoKsvpDRKO6X61ZTz6A_Qax7WY6mhT-u-WQQnV-1us4m" alt="24-Hour Campus Hackathon" class="w-full h-40 object-cover" data-stitch-original-src="9005a460da5dd4b8===../../images/event_hackathon.jpg">
+            <div class="p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-light-accent-container text-light-on-accent-container font-body text-label-sm">Coding</span>
+                <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-body text-label-sm">Closing Soon</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-primary">eMUlate 24H Hackathon</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Team up in squads of 4 to ship full-stack solutions.</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Feb 18, 2027 • 11:00 AM • Innovation Hub</p>
+            </div>
+          </div>
+          <footer class="px-gutter-md py-gutter-sm bg-light-surface-container-low border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+            <a href="../explore-events/ExploreEvents.html" data-design-text-token="label-md" class="px-gutter-sm py-gutter-xs rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-body text-label-md">View Details</a>
+            <a href="../explore-events/ExploreEvents.html" data-design-text-token="label-md" class="px-gutter-md py-gutter-xs rounded-md bg-light-accent text-light-on-accent font-body text-label-md">Register</a>
+          </footer>
+        </article>
+
+        <!-- Event 3 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden shadow-sm flex flex-col justify-between h-full">
+          <div>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBf9sQfLrdRW00O2Z3liU7kiTvKQ0WxdUijs0pt0mx-tmgQKUhw-ctmWq_h9H0jyttx3jCkIJm5t-wHhZeKb0CCwVM-p-Z7cxcLVa_63V8wgZot6zGeunWD1Lq6Qz1Q6YrslsmDn75lEpj9rD0nPo-RltP_D6Kte030UG97cKOk-WfAhWaLzGjurAI58xFKNGowGv568ncMNrKaCLNUoIiZYlVngCTZrQZI-d247ZYbPpKXmvTmRUtFUGxL9to" alt="Business Startup Pitch" class="w-full h-40 object-cover" data-stitch-original-src="5a3f6c5307b943e3===../../images/event_startup_pitch.jpg">
+            <div class="p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-body text-label-sm">Business</span>
+                <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-body text-label-sm">Open</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-primary">Business Startup Pitch</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Present your venture deck to alumni founders and mentors.</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Feb 19, 2027 • 10:30 AM • Seminar Hall B</p>
+            </div>
+          </div>
+          <footer class="px-gutter-md py-gutter-sm bg-light-surface-container-low border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+            <a href="../explore-events/ExploreEvents.html" data-design-text-token="label-md" class="px-gutter-sm py-gutter-xs rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-body text-label-md">View Details</a>
+            <a href="../explore-events/ExploreEvents.html" data-design-text-token="label-md" class="px-gutter-md py-gutter-xs rounded-md bg-light-accent text-light-on-accent font-body text-label-md">Register</a>
+          </footer>
+        </article>
+
+        <!-- Event 4 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden shadow-sm flex flex-col justify-between h-full">
+          <div>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBaM8bDdvuPNpaS7s9mQ0PXMdaeI6EgVEzmcZcbMd5wiJdpe3_vrIYrW9cYhAcSha0i1bnneoD7varQqdEqmCcyRsZfI9PH3ZDriUdTVTjyDq615gDn1N-IG6_ffHP0WIndTH5rU7ECk-kwQbEuOb5sYB_XCpLle_tDgQi-ZzHNRqtRi87q0Lj2ZQRbfGSrNy9RQEDvcuViwYwTxj4kqool8UzB6EnkiT9b0Gj2wn2A1_ZvULpNM-LUU7I-ZEEl" alt="Cultural Dance Competition" class="w-full h-40 object-cover" data-stitch-original-src="44ae1ca9a58796bc===../../images/event_cultural_dance.jpg">
+            <div class="p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-light-ai-container text-light-on-ai-container font-body text-label-sm">Music &amp; Dance</span>
+                <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-body text-label-sm">Open</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-primary">Cultural Dance Showcase</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Solo and group choreography finals on the main amphitheater stage.</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Feb 20, 2027 • 06:00 PM • Amphitheater</p>
+            </div>
+          </div>
+          <footer class="px-gutter-md py-gutter-sm bg-light-surface-container-low border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+            <a href="../explore-events/ExploreEvents.html" data-design-text-token="label-md" class="px-gutter-sm py-gutter-xs rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-body text-label-md">View Details</a>
+            <a href="../explore-events/ExploreEvents.html" data-design-text-token="label-md" class="px-gutter-md py-gutter-xs rounded-md bg-light-accent text-light-on-accent font-body text-label-md">Register</a>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- FESTIVAL CATEGORIES -->
+    <section id="venues" class="bg-light-surface-container-lowest border-y border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-section">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary mb-gutter-lg">Explore Festival Categories</h2>
+        <div class="flex flex-wrap gap-gutter-sm">
+          <a href="../explore-events/ExploreEvents.html" data-design-text-token="label-lg" class="px-gutter-md py-gutter-sm rounded-full bg-light-surface-container border border-light-outline-variant text-light-primary hover:border-light-accent font-body text-label-lg">Technology</a>
+          <a href="../explore-events/ExploreEvents.html" data-design-text-token="label-lg" class="px-gutter-md py-gutter-sm rounded-full bg-light-surface-container border border-light-outline-variant text-light-primary hover:border-light-accent font-body text-label-lg">Coding</a>
+          <a href="../explore-events/ExploreEvents.html" data-design-text-token="label-lg" class="px-gutter-md py-gutter-sm rounded-full bg-light-ai-container border border-light-outline-variant text-light-on-ai-container hover:border-light-ai-violet font-body text-label-lg">AI &amp; Data Science</a>
+          <a href="../explore-events/ExploreEvents.html" data-design-text-token="label-lg" class="px-gutter-md py-gutter-sm rounded-full bg-light-surface-container border border-light-outline-variant text-light-primary hover:border-light-accent font-body text-label-lg">Business &amp; Management</a>
+          <a href="../explore-events/ExploreEvents.html" data-design-text-token="label-lg" class="px-gutter-md py-gutter-sm rounded-full bg-light-surface-container border border-light-outline-variant text-light-primary hover:border-light-accent font-body text-label-lg">Cultural</a>
+          <a href="../explore-events/ExploreEvents.html" data-design-text-token="label-lg" class="px-gutter-md py-gutter-sm rounded-full bg-light-surface-container border border-light-outline-variant text-light-primary hover:border-light-accent font-body text-label-lg">Music &amp; Dance</a>
+          <a href="../explore-events/ExploreEvents.html" data-design-text-token="label-lg" class="px-gutter-md py-gutter-sm rounded-full bg-light-surface-container border border-light-outline-variant text-light-primary hover:border-light-accent font-body text-label-lg">Sports</a>
+          <a href="../explore-events/ExploreEvents.html" data-design-text-token="label-lg" class="px-gutter-md py-gutter-sm rounded-full bg-light-surface-container border border-light-outline-variant text-light-primary hover:border-light-accent font-body text-label-lg">Gaming</a>
+          <a href="../explore-events/ExploreEvents.html" data-design-text-token="label-lg" class="px-gutter-md py-gutter-sm rounded-full bg-light-surface-container border border-light-outline-variant text-light-primary hover:border-light-accent font-body text-label-lg">Art &amp; Creativity</a>
+          <a href="../explore-events/ExploreEvents.html" data-design-text-token="label-lg" class="px-gutter-md py-gutter-sm rounded-full bg-light-surface-container border border-light-outline-variant text-light-primary hover:border-light-accent font-body text-label-lg">Workshops</a>
+          <a href="../explore-events/ExploreEvents.html" data-design-text-token="label-lg" class="px-gutter-md py-gutter-sm rounded-full bg-light-surface-container border border-light-outline-variant text-light-primary hover:border-light-accent font-body text-label-lg">Competitions</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI ASSISTANT PROMO & FINAL CTA -->
+    <section class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-section grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg">
+      <div class="bg-dark-indigo text-dark-on-surface rounded-xl p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-body text-label-md text-highlight-cyan">AI Festival Concierge</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-dark-on-surface">Meet Your Personal Festival AI</h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant">
+            Ask questions, discover events, plan your schedule, and get personalized recommendations.
+          </p>
+        </div>
+        <div>
+          <a href="../ai-festmate-chat/AiFestmateChat.html" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-md bg-light-ai-violet text-light-on-ai-violet hover:bg-electric-blue transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">Chat with FestMate</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-body text-label-md text-light-accent">Marwadi University • Rajkot</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary">Ready to Explore eMUlate 2027?</h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">
+            Jump into the event catalog or open your student dashboard to start building your festival plan.
+          </p>
+        </div>
+        <div>
+          <a href="../explore-events/ExploreEvents.html" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-md bg-light-accent text-light-on-accent hover:bg-light-secondary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">Discover the Festival</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-deep-navy text-dark-on-surface border-t border-dark-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl grid grid-cols-1 md:grid-cols-4 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-sm">
+        <p data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">FestMate AI</p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+          Your Fest. Your AI. Your Experience. Designed for eMUlate 2027 at Marwadi University, Rajkot, Gujarat.
+        </p>
+      </div>
+      <div class="flex flex-col gap-gutter-xs">
+        <p data-design-text-token="label-lg" class="font-body text-label-lg text-dark-on-surface">Platform</p>
+        <a href="#top" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface">About FestMate AI</a>
+        <a href="../explore-events/ExploreEvents.html" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface">Events</a>
+        <a href="#schedule-preview" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface">Festival Information</a>
+      </div>
+      <div class="flex flex-col gap-gutter-xs">
+        <p data-design-text-token="label-lg" class="font-body text-label-lg text-dark-on-surface">Support</p>
+        <a href="../ai-festmate-chat/AiFestmateChat.html" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface">Help Center &amp; FAQs</a>
+        <a href="#top" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface">Contact Organizers</a>
+        <a href="#top" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface">Privacy &amp; Terms</a>
+      </div>
+      <div class="flex flex-col gap-gutter-xs">
+        <p data-design-text-token="label-lg" class="font-body text-label-lg text-dark-on-surface">University Info</p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Marwadi University, Rajkot–Morbi Road, Gujarat, India</p>
+        <p data-design-text-token="label-sm" class="font-body text-label-sm text-highlight-cyan">Demo Mode: Sample prototype data only</p>
+      </div>
+    </div>
+  </footer>
+
+
+
+</body></html>

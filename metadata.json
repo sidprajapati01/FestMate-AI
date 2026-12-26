@@ -1,0 +1,6 @@
+{
+  "name": "FestMate AI — eMUlate 2027",
+  "description": "Experience your campus festival smarter with AI. Discover events, plan conflict-free schedules, chat with FestMate AI, and manage eMUlate 2027 across Student, Organizer, and Admin portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

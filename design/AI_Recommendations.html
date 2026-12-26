@@ -1,0 +1,315 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Recommendations — FestMate AI | eMUlate 2027</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="64c31f063f32b2af===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#10152B',
+        'dark-indigo': '#20264A',
+        'electric-blue': '#6366F1',
+        'ai-accent': '#8B5CF6',
+        'highlight-cyan': '#22D3EE',
+        'on-highlight-cyan': '#083344',
+        'emerald-brand': '#10B981',
+        'amber-brand': '#F59E0B',
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#064E3B',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'light-primary': '#10152B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DDE1FF',
+        'light-on-primary-container': '#10152B',
+        'light-secondary': '#20264A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DEE0FF',
+        'light-on-secondary-container': '#12183C',
+        'light-accent': '#4F46E5',
+        'light-on-accent': '#FFFFFF',
+        'light-accent-container': '#E1E0FF',
+        'light-on-accent-container': '#07006C',
+        'light-ai-violet': '#7C3AED',
+        'light-on-ai-violet': '#FFFFFF',
+        'light-ai-container': '#F3E8FF',
+        'light-on-ai-container': '#3B0764',
+        'light-surface': '#F7F8FC',
+        'light-on-surface': '#111827',
+        'light-on-surface-variant': '#46464D',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F0F8',
+        'light-surface-container': '#EFF1F5',
+        'light-surface-container-high': '#E3E1EA',
+        'light-outline': '#77767E',
+        'light-outline-variant': '#C7C5CD',
+        'dark-primary': '#DDE1FF',
+        'dark-on-primary': '#10152B',
+        'dark-primary-container': '#20264A',
+        'dark-on-primary-container': '#DDE1FF',
+        'dark-secondary': '#BEC4F1',
+        'dark-on-secondary': '#12183C',
+        'dark-accent': '#8083FF',
+        'dark-on-accent': '#07006C',
+        'dark-ai-violet': '#C4B5FD',
+        'dark-on-ai-violet': '#2E1065',
+        'dark-surface': '#0B1020',
+        'dark-on-surface': '#F9FAFB',
+        'dark-on-surface-variant': '#ABAAB2',
+        'dark-surface-container-lowest': '#0B1020',
+        'dark-surface-container-low': '#10152B',
+        'dark-surface-container': '#151A30',
+        'dark-surface-container-high': '#20264A',
+        'dark-outline': '#8F9194',
+        'dark-outline-variant': '#2A2F46',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.35px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-screen flex">
+
+  <!-- STUDENT SIDEBAR -->
+  <aside class="hidden lg:flex lg:flex-col lg:w-64 shrink-0 min-h-screen bg-deep-navy text-dark-on-surface border-r border-dark-outline-variant justify-between">
+    <div class="p-gutter-lg flex flex-col gap-gutter-xl">
+      <a href="../home-landing/HomeLanding.html" class="flex items-center gap-gutter-sm">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-dark-indigo text-highlight-cyan">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">auto_awesome</span>
+        </span>
+        <span class="flex flex-col">
+          <span class="font-headline text-title-md text-dark-on-surface leading-none">FestMate AI</span>
+          <span class="font-body text-label-sm text-dark-on-surface-variant">Student Portal</span>
+        </span>
+      </a>
+      <nav aria-label="Student navigation" class="flex flex-col gap-gutter-xs">
+        <a href="../student-dashboard/StudentDashboard.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo hover:text-dark-on-surface text-label-lg"><span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span><span>Overview</span></a>
+        <a href="../explore-events/ExploreEvents.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo hover:text-dark-on-surface text-label-lg"><span class="material-symbols-outlined text-title-md" aria-hidden="true">explore</span><span>Explore Events</span></a>
+        <a href="../student-dashboard/StudentDashboard.html#registrations" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo hover:text-dark-on-surface text-label-lg"><span class="material-symbols-outlined text-title-md" aria-hidden="true">confirmation_number</span><span>My Registrations</span></a>
+        <a href="../student-dashboard/StudentDashboard.html#saved" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo hover:text-dark-on-surface text-label-lg"><span class="material-symbols-outlined text-title-md" aria-hidden="true">bookmark</span><span>Saved Events</span></a>
+        <button type="button" id="nav-recs" onclick="switchAiTab(&#39;recs&#39;)" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-light-accent text-light-on-accent text-label-lg text-left"><span class="material-symbols-outlined text-title-md" aria-hidden="true">recommend</span><span>AI Recs &amp; Schedule</span></button>
+        <a href="../ai-festmate-chat/AiFestmateChat.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo hover:text-dark-on-surface text-label-lg"><span class="material-symbols-outlined text-title-md text-highlight-cyan" aria-hidden="true">smart_toy</span><span>FestMate AI</span></a>
+        <a href="../student-profile/StudentProfile.html#notifications" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo hover:text-dark-on-surface text-label-lg">
+          <span class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md" aria-hidden="true">notifications</span><span>Notifications</span></span>
+          <span class="px-gutter-xs py-0.5 rounded-full bg-light-accent text-light-on-accent text-label-sm tabular-nums">3</span>
+        </a>
+        <a href="../student-profile/StudentProfile.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo hover:text-dark-on-surface text-label-lg"><span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span><span>Profile &amp; Settings</span></a>
+      </nav>
+    </div>
+    <div class="p-gutter-lg border-t border-dark-outline-variant flex items-center gap-gutter-sm">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrDze9irr4KWecEluK0YI3udtGRD5Iy1V7D4so564R-YkI5sp-Mz1ogObcjwHg0y5o2sHJbY8qjJk_vafMoFqW0LVe8pPofTHBY1JTVxGZI73hunyJ8_rppo_a4Q6BJ0FDm4K2qgxLk5ZQD65F7ErG5EcxxkkiLUlW5cn2kd-qllDC-ccFTSxpPjup_ijJx9G5PP_XadWVWEBpCuXvvjlQ5QSnZegvMBQYWxZVxxb5ZgC4pkXb0zrem300U_UZnZ" alt="Aarav Patel" class="w-10 h-10 rounded-full object-cover" data-stitch-original-src="07bd84365692c1e3===../../images/student_avatar_aarav.jpg">
+      <div class="flex flex-col">
+        <span class="text-label-md text-dark-on-surface">Aarav Patel</span>
+        <span class="text-body-sm text-dark-on-surface-variant">B.Tech CE • Sem 6</span>
+      </div>
+    </div>
+  </aside>
+
+  <div id="recs" class="flex-1 flex flex-col min-w-0">
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg min-h-16 py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <span class="material-symbols-outlined text-title-lg text-light-ai-violet shrink-0" aria-hidden="true">auto_awesome</span>
+        <h1 class="font-headline text-title-lg text-light-primary truncate">AI Recommendations &amp; Schedule Planner</h1>
+      </div>
+      <div class="inline-flex rounded-lg bg-light-surface-container p-1 border border-light-outline-variant shrink-0" role="tablist" aria-label="AI planner views">
+        <button type="button" id="ai-tab-recs" role="tab" aria-selected="true" onclick="switchAiTab(&#39;recs&#39;)" class="px-gutter-sm sm:px-gutter-md py-gutter-xs rounded-md bg-light-surface-container-lowest text-light-primary font-body text-label-md shadow-sm">Recommendations</button>
+        <button type="button" id="ai-tab-schedule" role="tab" aria-selected="false" onclick="switchAiTab(&#39;schedule&#39;)" class="px-gutter-sm sm:px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary font-body text-label-md">Schedule Planner</button>
+      </div>
+    </header>
+
+    <main class="flex-1 p-gutter-lg max-w-6xl w-full mx-auto flex flex-col gap-gutter-xl">
+      <!-- RECOMMENDATIONS PANEL -->
+      <div id="ai-panel-recs" class="flex flex-col gap-gutter-xl">
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-title-md text-light-primary">Matching Criteria (Preview UI)</h2>
+            <p class="text-body-sm text-light-on-surface-variant">Dept: Computer Engineering • Skills: Python, ML • Level: Intermediate • Available: All 3 Days</p>
+          </div>
+          <button type="button" onclick="switchAiTab(&#39;schedule&#39;)" class="px-gutter-md py-gutter-xs rounded-md bg-light-ai-violet text-light-on-ai-violet text-label-md">Generate My Festival Plan</button>
+        </section>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="px-gutter-sm py-0.5 rounded-full bg-light-ai-container text-light-on-ai-container text-label-sm">Match Score Placeholder</span>
+                <span class="px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container text-label-sm">Open</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-light-primary mt-gutter-xs">AI Innovation Challenge</h3>
+              <p class="text-body-sm text-light-on-surface-variant"><strong>Why recommended:</strong> Aligns with your Python and Machine Learning profile.</p>
+              <p class="text-body-sm text-light-on-surface-variant tabular-nums">Feb 18, 2027 • Main Auditorium</p>
+            </div>
+            <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+              <a href="../event-details/EventDetails.html" class="px-gutter-md py-gutter-xs rounded-md border border-light-outline-variant text-light-primary text-label-md">View Details</a>
+              <a href="../student-dashboard/StudentDashboard.html#saved" class="px-gutter-md py-gutter-xs rounded-md bg-light-accent text-light-on-accent text-label-md">Save Event</a>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="px-gutter-sm py-0.5 rounded-full bg-light-ai-container text-light-on-ai-container text-label-sm">Match Score Placeholder</span>
+                <span class="px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container text-label-sm">Open</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-light-primary mt-gutter-xs">Autonomous Robotics Workshop</h3>
+              <p class="text-body-sm text-light-on-surface-variant"><strong>Why recommended:</strong> Fits your open Day 2 afternoon slot with zero conflict.</p>
+              <p class="text-body-sm text-light-on-surface-variant tabular-nums">Feb 19, 2027 • Robotics Lab</p>
+            </div>
+            <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+              <a href="../event-details/EventDetails.html" class="px-gutter-md py-gutter-xs rounded-md border border-light-outline-variant text-light-primary text-label-md">View Details</a>
+              <a href="../student-dashboard/StudentDashboard.html#saved" class="px-gutter-md py-gutter-xs rounded-md bg-light-accent text-light-on-accent text-label-md">Save Event</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- AI SCHEDULE PLANNER PANEL (MERGED FROM AiScheduleAssistant.html) -->
+      <div id="ai-panel-schedule" hidden class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <section class="lg:col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-title-md text-light-primary">Plan Preferences</h2>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="text-label-md text-light-primary">Festival Day</span>
+            <select class="rounded-md border border-light-outline-variant bg-light-surface text-body-md">
+              <option>Day 1 — Feb 18, 2027</option>
+              <option>Day 2 — Feb 19, 2027</option>
+              <option>Day 3 — Feb 20, 2027</option>
+            </select>
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="text-label-md text-light-primary">Available Time</span>
+            <input type="text" value="09:00 AM – 06:00 PM" class="rounded-md border border-light-outline-variant bg-light-surface text-body-md tabular-nums">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="text-label-md text-light-primary">Break Preference</span>
+            <select class="rounded-md border border-light-outline-variant bg-light-surface text-body-md">
+              <option>60 min lunch break (12:30 PM)</option>
+              <option>30 min short breaks</option>
+            </select>
+          </label>
+          <button type="button" class="w-full py-gutter-sm rounded-md bg-light-accent text-light-on-accent text-label-lg">Build Optimal Plan</button>
+        </section>
+
+        <section class="lg:col-span-8 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <h2 class="font-headline text-title-lg text-light-primary">Suggested Day 1 Timeline</h2>
+            <span class="px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container text-label-sm">0 Conflicts • Sample Plan</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="p-gutter-md rounded-md bg-light-surface border border-light-outline-variant">
+              <p class="text-label-md text-light-accent tabular-nums">09:00 AM – 12:00 PM</p>
+              <p class="font-headline text-title-md text-light-primary">AI Innovation Challenge</p>
+              <p class="text-body-sm text-light-on-surface-variant">Main Auditorium • Priority Event</p>
+            </div>
+            <div class="p-gutter-sm rounded-md bg-light-surface-container text-body-sm text-light-on-surface-variant">
+              12:00 PM – 01:30 PM • Suggested Lunch &amp; Walk Buffer (Est. 8 min walk placeholder)
+            </div>
+            <div class="p-gutter-md rounded-md bg-light-surface border border-light-outline-variant">
+              <p class="text-label-md text-light-accent tabular-nums">02:00 PM – 04:00 PM</p>
+              <p class="font-headline text-title-md text-light-primary">Competitive Coding Sprint</p>
+              <p class="text-body-sm text-light-on-surface-variant">Lab Block C-204 • Matches your coding track</p>
+            </div>
+          </div>
+
+          <div class="flex justify-end gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <button type="button" class="px-gutter-md py-gutter-xs rounded-md border border-light-outline-variant text-light-primary text-label-md">Regenerate Schedule</button>
+            <a href="../student-dashboard/StudentDashboard.html" class="px-gutter-lg py-gutter-xs rounded-md bg-light-primary text-light-on-primary text-label-md">Save Schedule</a>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    function switchAiTab(tab) {
+      const isSched = tab === 'schedule';
+      document.getElementById('ai-panel-recs').hidden = isSched;
+      document.getElementById('ai-panel-schedule').hidden = !isSched;
+      const tRecs = document.getElementById('ai-tab-recs');
+      const tSched = document.getElementById('ai-tab-schedule');
+      tRecs.setAttribute('aria-selected', String(!isSched));
+      tSched.setAttribute('aria-selected', String(isSched));
+      tRecs.className = !isSched
+        ? 'px-gutter-md py-gutter-xs rounded-md bg-light-surface-container-lowest text-light-primary font-body text-label-md shadow-sm'
+        : 'px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary font-body text-label-md';
+      tSched.className = isSched
+        ? 'px-gutter-md py-gutter-xs rounded-md bg-light-surface-container-lowest text-light-primary font-body text-label-md shadow-sm'
+        : 'px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary font-body text-label-md';
+    }
+    if (window.location.hash === '#schedule') switchAiTab('schedule');
+  </script>
+
+
+</body></html>

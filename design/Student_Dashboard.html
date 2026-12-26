@@ -1,0 +1,558 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard — FestMate AI | eMUlate 2027</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="64c31f063f32b2af===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#10152B',
+        'dark-indigo': '#20264A',
+        'electric-blue': '#6366F1',
+        'ai-accent': '#8B5CF6',
+        'highlight-cyan': '#22D3EE',
+        'on-highlight-cyan': '#083344',
+        'emerald-brand': '#10B981',
+        'amber-brand': '#F59E0B',
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#064E3B',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'light-primary': '#10152B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DDE1FF',
+        'light-on-primary-container': '#10152B',
+        'light-secondary': '#20264A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DEE0FF',
+        'light-on-secondary-container': '#12183C',
+        'light-accent': '#4F46E5',
+        'light-on-accent': '#FFFFFF',
+        'light-accent-container': '#E1E0FF',
+        'light-on-accent-container': '#07006C',
+        'light-ai-violet': '#7C3AED',
+        'light-on-ai-violet': '#FFFFFF',
+        'light-ai-container': '#F3E8FF',
+        'light-on-ai-container': '#3B0764',
+        'light-surface': '#F7F8FC',
+        'light-on-surface': '#111827',
+        'light-on-surface-variant': '#46464D',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F0F8',
+        'light-surface-container': '#EFF1F5',
+        'light-surface-container-high': '#E3E1EA',
+        'light-outline': '#77767E',
+        'light-outline-variant': '#C7C5CD',
+        'dark-primary': '#DDE1FF',
+        'dark-on-primary': '#10152B',
+        'dark-primary-container': '#20264A',
+        'dark-on-primary-container': '#DDE1FF',
+        'dark-secondary': '#BEC4F1',
+        'dark-on-secondary': '#12183C',
+        'dark-accent': '#8083FF',
+        'dark-on-accent': '#07006C',
+        'dark-ai-violet': '#C4B5FD',
+        'dark-on-ai-violet': '#2E1065',
+        'dark-surface': '#0B1020',
+        'dark-on-surface': '#F9FAFB',
+        'dark-on-surface-variant': '#ABAAB2',
+        'dark-surface-container-lowest': '#0B1020',
+        'dark-surface-container-low': '#10152B',
+        'dark-surface-container': '#151A30',
+        'dark-surface-container-high': '#20264A',
+        'dark-outline': '#8F9194',
+        'dark-outline-variant': '#2A2F46',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.35px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-screen flex">
+
+  <!-- STUDENT SIDEBAR -->
+  <aside class="hidden lg:flex lg:flex-col lg:w-64 shrink-0 min-h-screen bg-deep-navy text-dark-on-surface border-r border-dark-outline-variant justify-between">
+    <div class="p-gutter-lg flex flex-col gap-gutter-xl">
+      <a href="../home-landing/HomeLanding.html" class="flex items-center gap-gutter-sm">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-dark-indigo text-highlight-cyan">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">auto_awesome</span>
+        </span>
+        <span class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-dark-on-surface leading-none">FestMate AI</span>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-dark-on-surface-variant">Student Portal</span>
+        </span>
+      </a>
+
+      <nav aria-label="Student navigation" class="flex flex-col gap-gutter-xs">
+        <button type="button" id="nav-overview" onclick="switchStudentTab(&#39;overview&#39;)" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-light-accent text-light-on-accent text-left">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">Overview</span>
+        </button>
+        <a href="../explore-events/ExploreEvents.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">explore</span>
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">Explore Events</span>
+        </a>
+        <button type="button" id="nav-registrations" onclick="switchStudentTab(&#39;registrations&#39;)" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo hover:text-dark-on-surface transition-colors duration-state-change text-left">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">confirmation_number</span>
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">My Registrations</span>
+        </button>
+        <button type="button" id="nav-saved" onclick="switchStudentTab(&#39;saved&#39;)" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo hover:text-dark-on-surface transition-colors duration-state-change text-left">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">bookmark</span>
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">Saved Events</span>
+        </button>
+        <a href="../ai-recommendations/AiRecommendations.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">recommend</span>
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">AI Recs &amp; Schedule</span>
+        </a>
+        <a href="../ai-festmate-chat/AiFestmateChat.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md text-highlight-cyan" aria-hidden="true">smart_toy</span>
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">FestMate AI</span>
+        </a>
+        <a href="../student-profile/StudentProfile.html#notifications" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">notifications</span>
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">Notifications</span>
+          </span>
+          <span data-design-text-token="label-sm" class="px-gutter-xs py-0.5 rounded-full bg-light-accent text-light-on-accent font-body text-label-sm tabular-nums">3</span>
+        </a>
+        <a href="../student-profile/StudentProfile.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">Profile &amp; Settings</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="p-gutter-lg border-t border-dark-outline-variant flex items-center gap-gutter-sm">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrDze9irr4KWecEluK0YI3udtGRD5Iy1V7D4so564R-YkI5sp-Mz1ogObcjwHg0y5o2sHJbY8qjJk_vafMoFqW0LVe8pPofTHBY1JTVxGZI73hunyJ8_rppo_a4Q6BJ0FDm4K2qgxLk5ZQD65F7ErG5EcxxkkiLUlW5cn2kd-qllDC-ccFTSxpPjup_ijJx9G5PP_XadWVWEBpCuXvvjlQ5QSnZegvMBQYWxZVxxb5ZgC4pkXb0zrem300U_UZnZ" alt="Aarav Patel" class="w-10 h-10 rounded-full object-cover" data-stitch-original-src="07bd84365692c1e3===../../images/student_avatar_aarav.jpg">
+      <div class="flex flex-col">
+        <span data-design-text-token="label-md" class="font-body text-label-md text-dark-on-surface">Aarav Patel</span>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">B.Tech CE • Sem 6</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT AREA -->
+  <div class="flex-1 flex flex-col min-w-0">
+    <!-- DASHBOARD HEADER -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <h1 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">Welcome back, Aarav</h1>
+        <span data-design-text-token="label-md" class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-accent-container text-light-on-accent-container font-body text-label-md tabular-nums">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">timer</span>
+          <span>42 Days to eMUlate 2027 (Sample)</span>
+        </span>
+      </div>
+
+      <div class="flex items-center gap-gutter-md">
+        <div class="hidden md:flex relative items-center w-64">
+          <span class="material-symbols-outlined absolute left-3 text-title-md text-light-on-surface-variant pointer-events-none" aria-hidden="true">search</span>
+          <input type="search" aria-label="Search dashboard" placeholder="Search events or venues..." class="w-full pl-9 pr-gutter-sm py-gutter-xs rounded-md bg-light-surface border border-light-outline-variant text-body-sm text-light-on-surface">
+        </div>
+        <a href="../student-profile/StudentProfile.html#notifications" aria-label="Notifications" class="relative p-gutter-xs rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+          <span class="absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-emerald-brand"></span>
+        </a>
+        <a href="../student-profile/StudentProfile.html">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDze9irr4KWecEluK0YI3udtGRD5Iy1V7D4so564R-YkI5sp-Mz1ogObcjwHg0y5o2sHJbY8qjJk_vafMoFqW0LVe8pPofTHBY1JTVxGZI73hunyJ8_rppo_a4Q6BJ0FDm4K2qgxLk5ZQD65F7ErG5EcxxkkiLUlW5cn2kd-qllDC-ccFTSxpPjup_ijJx9G5PP_XadWVWEBpCuXvvjlQ5QSnZegvMBQYWxZVxxb5ZgC4pkXb0zrem300U_UZnZ" alt="Student profile avatar" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="07bd84365692c1e3===../../images/student_avatar_aarav.jpg">
+        </a>
+      </div>
+    </header>
+
+    <main id="overview" class="flex-1 p-gutter-lg max-w-7xl w-full mx-auto flex flex-col gap-gutter-xl">
+      <!-- WORKSPACE VIEW TABS -->
+      <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="inline-flex rounded-lg bg-light-surface-container p-1 border border-light-outline-variant" role="tablist" aria-label="Student dashboard sections">
+          <button type="button" id="sd-tab-overview" role="tab" aria-selected="true" onclick="switchStudentTab(&#39;overview&#39;)" class="px-gutter-md py-gutter-xs rounded-md bg-light-surface-container-lowest text-light-primary font-body text-label-md shadow-sm">Overview</button>
+          <button type="button" id="sd-tab-registrations" role="tab" aria-selected="false" onclick="switchStudentTab(&#39;registrations&#39;)" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary font-body text-label-md">My Registrations (3)</button>
+          <button type="button" id="sd-tab-saved" role="tab" aria-selected="false" onclick="switchStudentTab(&#39;saved&#39;)" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary font-body text-label-md">Saved Events (3)</button>
+        </div>
+        <a href="../explore-events/ExploreEvents.html" class="px-gutter-md py-gutter-xs rounded-md bg-light-accent text-light-on-accent text-label-md">Browse More Events</a>
+      </div>
+
+      <!-- TAB 1: OVERVIEW -->
+      <div id="sd-panel-overview" class="flex flex-col gap-gutter-xl">
+        <!-- OVERVIEW METRIC CARDS -->
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Registered Events</span>
+              <span class="material-symbols-outlined text-title-lg text-light-accent" aria-hidden="true">confirmation_number</span>
+            </div>
+            <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">4</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Sample registrations</p>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Upcoming Events</span>
+              <span class="material-symbols-outlined text-title-lg text-success" aria-hidden="true">event_upcoming</span>
+            </div>
+            <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">2</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Scheduled for Day 1</p>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Saved Events</span>
+              <span class="material-symbols-outlined text-title-lg text-light-ai-violet" aria-hidden="true">bookmark</span>
+            </div>
+            <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">6</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">2 closing soon</p>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Schedule Completion</span>
+              <span class="material-symbols-outlined text-title-lg text-warning" aria-hidden="true">pie_chart</span>
+            </div>
+            <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">75%</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Day 1 &amp; Day 2 planned</p>
+          </article>
+        </section>
+
+        <!-- MAIN WORKSPACE GRID -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+          <!-- LEFT 8 COLS: REGISTERED EVENTS + RECOMMENDATIONS -->
+          <div class="lg:col-span-8 flex flex-col gap-gutter-xl">
+            <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">Upcoming Registered Events</h2>
+                <button type="button" onclick="switchStudentTab(&#39;registrations&#39;)" class="text-label-md text-light-accent hover:underline">Manage All</button>
+              </div>
+
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="p-gutter-md rounded-md bg-light-surface border border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <div class="flex items-center gap-gutter-sm">
+                      <span data-design-text-token="title-md" class="font-headline text-title-md text-light-primary">AI Innovation Challenge</span>
+                      <span data-design-text-token="label-sm" class="px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-body text-label-sm">Confirmed</span>
+                    </div>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">ID: EMU27-SAMPLE-104 • Feb 18, 09:00 AM • Main Auditorium</p>
+                  </div>
+                  <a href="../event-details/EventDetails.html" data-design-text-token="label-md" class="px-gutter-md py-gutter-xs rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-body text-label-md">View Details</a>
+                </div>
+
+                <div class="p-gutter-md rounded-md bg-light-surface border border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <div class="flex items-center gap-gutter-sm">
+                      <span data-design-text-token="title-md" class="font-headline text-title-md text-light-primary">Competitive Coding Sprint</span>
+                      <span data-design-text-token="label-sm" class="px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-body text-label-sm">Confirmed</span>
+                    </div>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">ID: EMU27-SAMPLE-118 • Feb 18, 02:00 PM • Lab Block C-204</p>
+                  </div>
+                  <a href="../event-details/EventDetails.html" data-design-text-token="label-md" class="px-gutter-md py-gutter-xs rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-body text-label-md">View Details</a>
+                </div>
+              </div>
+            </section>
+
+            <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-lg text-light-ai-violet" aria-hidden="true">auto_awesome</span>
+                  <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">Personalized Event Recommendations</h2>
+                </div>
+                <a href="../ai-recommendations/AiRecommendations.html" class="text-label-md text-light-accent hover:underline">See All</a>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                <article class="p-gutter-md rounded-md bg-light-surface border border-light-outline-variant flex flex-col justify-between gap-gutter-sm">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="label-sm" class="w-fit px-gutter-sm py-0.5 rounded-full bg-light-ai-container text-light-on-ai-container font-body text-label-sm">Skill Fit: Python &amp; Embedded</span>
+                    <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-primary">Autonomous Robotics Workshop</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Fits your free afternoon slot on Day 2 with zero schedule overlap.</p>
+                  </div>
+                  <div class="flex items-center justify-between pt-gutter-xs">
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Feb 19 • 01:30 PM</span>
+                    <button type="button" onclick="switchStudentTab(&#39;saved&#39;)" data-design-text-token="label-md" class="font-body text-label-md text-light-accent hover:underline">Save Event</button>
+                  </div>
+                </article>
+
+                <article class="p-gutter-md rounded-md bg-light-surface border border-light-outline-variant flex flex-col justify-between gap-gutter-sm">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="label-sm" class="w-fit px-gutter-sm py-0.5 rounded-full bg-light-accent-container text-light-on-accent-container font-body text-label-sm">Team Opportunity</span>
+                    <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-primary">Business Startup Pitch</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Great match for turning your hackathon prototype into a venture pitch.</p>
+                  </div>
+                  <div class="flex items-center justify-between pt-gutter-xs">
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Feb 19 • 10:30 AM</span>
+                    <button type="button" onclick="switchStudentTab(&#39;saved&#39;)" data-design-text-token="label-md" class="font-body text-label-md text-light-accent hover:underline">Save Event</button>
+                  </div>
+                </article>
+              </div>
+            </section>
+          </div>
+
+          <!-- RIGHT 4 COLS: ASK FESTMATE AI + SCHEDULE + NOTIFICATIONS -->
+          <div class="lg:col-span-4 flex flex-col gap-gutter-xl">
+            <section class="bg-dark-indigo text-dark-on-surface rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-ai-violet text-light-on-ai-violet">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">smart_toy</span>
+                </span>
+                <div>
+                  <h2 data-design-text-token="title-md" class="font-headline text-title-md text-dark-on-surface">Ask FestMate AI</h2>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Instant schedule &amp; event help</p>
+                </div>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+                “Show me beginner-friendly events on Day 2 that don’t overlap with my Robotics Workshop.”
+              </p>
+              <a href="../ai-festmate-chat/AiFestmateChat.html" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-light-accent text-light-on-accent hover:bg-light-accent transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg">Open AI Assistant</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </section>
+
+            <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-primary">My Schedule (Day 1)</h2>
+                <a href="../ai-recommendations/AiRecommendations.html#schedule" class="text-label-sm text-light-accent hover:underline">Planner</a>
+              </div>
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="p-gutter-sm rounded-md bg-light-surface border border-light-outline-variant">
+                  <p data-design-text-token="label-md" class="font-body text-label-md text-light-primary tabular-nums">09:00 AM — AI Innovation Challenge</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Main Auditorium • 3h</p>
+                </div>
+                <div class="p-gutter-sm rounded-md bg-light-surface border border-light-outline-variant">
+                  <p data-design-text-token="label-md" class="font-body text-label-md text-light-primary tabular-nums">02:00 PM — Competitive Coding Sprint</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Lab Block C-204 • 2h</p>
+                </div>
+              </div>
+            </section>
+
+            <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-primary">Recent Notifications</h2>
+                <a href="../student-profile/StudentProfile.html#notifications" class="text-label-sm text-light-accent hover:underline">All</a>
+              </div>
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-start gap-gutter-sm">
+                  <span class="mt-1.5 w-2 h-2 rounded-full bg-emerald-brand shrink-0"></span>
+                  <div>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary">Sample registration confirmed for AI Innovation Challenge.</p>
+                    <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">2 hours ago</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-gutter-sm">
+                  <span class="mt-1.5 w-2 h-2 rounded-full bg-light-accent shrink-0"></span>
+                  <div>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary">Venue note: Lab Block C-204 doors open 15 mins early.</p>
+                    <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Yesterday</p>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: MY REGISTRATIONS (MERGED FROM MyRegistrations.html) -->
+      <section id="sd-panel-registrations" hidden class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <div>
+            <h2 class="font-headline text-title-lg text-light-primary">My Registrations (Sample)</h2>
+            <p class="text-body-sm text-light-on-surface-variant">All event registrations, team details, and confirmation statuses.</p>
+          </div>
+          <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant text-label-sm">Demo Records</span>
+        </div>
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-surface-container-low border-b border-light-outline-variant text-label-md text-light-on-surface-variant">
+              <tr>
+                <th class="p-gutter-md">Event Name</th>
+                <th class="p-gutter-md">Registration ID</th>
+                <th class="p-gutter-md">Event Date</th>
+                <th class="p-gutter-md">Team</th>
+                <th class="p-gutter-md">Status</th>
+                <th class="p-gutter-md text-right">Actions</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-light-outline-variant text-body-md">
+              <tr>
+                <td class="p-gutter-md font-semibold text-light-primary">AI Innovation Challenge</td>
+                <td class="p-gutter-md tabular-nums text-light-on-surface-variant">EMU27-SAMPLE-104</td>
+                <td class="p-gutter-md tabular-nums text-light-on-surface-variant">Feb 18, 2027</td>
+                <td class="p-gutter-md text-light-on-surface-variant">NeuralSpark MU (3)</td>
+                <td class="p-gutter-md"><span class="px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container text-label-sm">Confirmed</span></td>
+                <td class="p-gutter-md text-right">
+                  <a href="../event-details/EventDetails.html" class="text-label-md text-light-accent hover:underline mr-gutter-sm">View</a>
+                  <button type="button" class="text-label-md text-error hover:underline">Cancel</button>
+                </td>
+              </tr>
+              <tr>
+                <td class="p-gutter-md font-semibold text-light-primary">Competitive Coding Sprint</td>
+                <td class="p-gutter-md tabular-nums text-light-on-surface-variant">EMU27-SAMPLE-118</td>
+                <td class="p-gutter-md tabular-nums text-light-on-surface-variant">Feb 18, 2027</td>
+                <td class="p-gutter-md text-light-on-surface-variant">Individual</td>
+                <td class="p-gutter-md"><span class="px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container text-label-sm">Confirmed</span></td>
+                <td class="p-gutter-md text-right">
+                  <a href="../event-details/EventDetails.html" class="text-label-md text-light-accent hover:underline mr-gutter-sm">View</a>
+                  <button type="button" class="text-label-md text-error hover:underline">Cancel</button>
+                </td>
+              </tr>
+              <tr>
+                <td class="p-gutter-md font-semibold text-light-primary">eMUlate 24H Hackathon</td>
+                <td class="p-gutter-md tabular-nums text-light-on-surface-variant">EMU27-SAMPLE-209</td>
+                <td class="p-gutter-md tabular-nums text-light-on-surface-variant">Feb 18, 2027</td>
+                <td class="p-gutter-md text-light-on-surface-variant">CodeCraft (4)</td>
+                <td class="p-gutter-md"><span class="px-gutter-sm py-0.5 rounded-full bg-warning-container text-on-warning-container text-label-sm">Pending Review</span></td>
+                <td class="p-gutter-md text-right">
+                  <a href="../event-details/EventDetails.html" class="text-label-md text-light-accent hover:underline mr-gutter-sm">View</a>
+                  <button type="button" class="text-label-md text-error hover:underline">Cancel</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- TAB 3: SAVED EVENTS (MERGED FROM MySavedEvents.html) -->
+      <section id="sd-panel-saved" hidden class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <div>
+            <h2 class="font-headline text-title-lg text-light-primary">My Saved Events</h2>
+            <p class="text-body-sm text-light-on-surface-variant">Bookmarked eMUlate 2027 sessions you plan to register for.</p>
+          </div>
+          <a href="../explore-events/ExploreEvents.html" class="px-gutter-md py-gutter-xs rounded-md border border-light-outline-variant text-light-primary text-label-md">Explore More</a>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-start">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="w-fit px-gutter-sm py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container text-label-sm">Business</span>
+              <h3 class="font-headline text-title-lg text-light-primary">Business Startup Pitch</h3>
+              <p class="text-body-sm text-light-on-surface-variant tabular-nums">Feb 19, 2027 • 10:30 AM • Seminar Hall B</p>
+            </div>
+            <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+              <button type="button" class="text-label-md text-error hover:underline">Remove</button>
+              <a href="../event-details/EventDetails.html#register" class="px-gutter-md py-gutter-xs rounded-md bg-light-accent text-light-on-accent text-label-md">Register</a>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="w-fit px-gutter-sm py-0.5 rounded-full bg-light-ai-container text-light-on-ai-container text-label-sm">Workshops</span>
+              <h3 class="font-headline text-title-lg text-light-primary">Autonomous Robotics Workshop</h3>
+              <p class="text-body-sm text-light-on-surface-variant tabular-nums">Feb 19, 2027 • 01:30 PM • Robotics Lab</p>
+            </div>
+            <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+              <button type="button" class="text-label-md text-error hover:underline">Remove</button>
+              <a href="../event-details/EventDetails.html#register" class="px-gutter-md py-gutter-xs rounded-md bg-light-accent text-light-on-accent text-label-md">Register</a>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="w-fit px-gutter-sm py-0.5 rounded-full bg-light-accent-container text-light-on-accent-container text-label-sm">Cultural</span>
+              <h3 class="font-headline text-title-lg text-light-primary">Cultural Dance Showcase</h3>
+              <p class="text-body-sm text-light-on-surface-variant tabular-nums">Feb 20, 2027 • 06:00 PM • Amphitheater</p>
+            </div>
+            <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+              <button type="button" class="text-label-md text-error hover:underline">Remove</button>
+              <a href="../event-details/EventDetails.html" class="px-gutter-md py-gutter-xs rounded-md border border-light-outline-variant text-light-primary text-label-md">View Details</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    function switchStudentTab(tab) {
+      const tabs = ['overview', 'registrations', 'saved'];
+      tabs.forEach(t => {
+        const active = t === tab;
+        document.getElementById('sd-panel-' + t).hidden = !active;
+        const btn = document.getElementById('sd-tab-' + t);
+        btn.setAttribute('aria-selected', String(active));
+        btn.className = active
+          ? 'px-gutter-md py-gutter-xs rounded-md bg-light-surface-container-lowest text-light-primary font-body text-label-md shadow-sm'
+          : 'px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary font-body text-label-md';
+        const nav = document.getElementById('nav-' + t);
+        if (nav) {
+          nav.className = active
+            ? 'flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-light-accent text-light-on-accent text-left'
+            : 'flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo hover:text-dark-on-surface transition-colors duration-state-change text-left';
+        }
+      });
+    }
+    const h = window.location.hash.replace('#', '');
+    if (h === 'registrations' || h === 'saved') switchStudentTab(h);
+  </script>
+
+
+</body></html>

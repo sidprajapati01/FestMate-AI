@@ -1,0 +1,592 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Organizer Dashboard — FestMate AI | eMUlate 2027</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="64c31f063f32b2af===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#10152B',
+        'dark-indigo': '#20264A',
+        'electric-blue': '#6366F1',
+        'ai-accent': '#8B5CF6',
+        'highlight-cyan': '#22D3EE',
+        'on-highlight-cyan': '#083344',
+        'emerald-brand': '#10B981',
+        'amber-brand': '#F59E0B',
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#064E3B',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'light-primary': '#10152B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DDE1FF',
+        'light-on-primary-container': '#10152B',
+        'light-secondary': '#20264A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DEE0FF',
+        'light-on-secondary-container': '#12183C',
+        'light-accent': '#4F46E5',
+        'light-on-accent': '#FFFFFF',
+        'light-accent-container': '#E1E0FF',
+        'light-on-accent-container': '#07006C',
+        'light-ai-violet': '#7C3AED',
+        'light-on-ai-violet': '#FFFFFF',
+        'light-ai-container': '#F3E8FF',
+        'light-on-ai-container': '#3B0764',
+        'light-surface': '#F7F8FC',
+        'light-on-surface': '#111827',
+        'light-on-surface-variant': '#46464D',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F0F8',
+        'light-surface-container': '#EFF1F5',
+        'light-surface-container-high': '#E3E1EA',
+        'light-outline': '#77767E',
+        'light-outline-variant': '#C7C5CD',
+        'dark-primary': '#DDE1FF',
+        'dark-on-primary': '#10152B',
+        'dark-primary-container': '#20264A',
+        'dark-on-primary-container': '#DDE1FF',
+        'dark-secondary': '#BEC4F1',
+        'dark-on-secondary': '#12183C',
+        'dark-accent': '#8083FF',
+        'dark-on-accent': '#07006C',
+        'dark-ai-violet': '#C4B5FD',
+        'dark-on-ai-violet': '#2E1065',
+        'dark-surface': '#0B1020',
+        'dark-on-surface': '#F9FAFB',
+        'dark-on-surface-variant': '#ABAAB2',
+        'dark-surface-container-lowest': '#0B1020',
+        'dark-surface-container-low': '#10152B',
+        'dark-surface-container': '#151A30',
+        'dark-surface-container-high': '#20264A',
+        'dark-outline': '#8F9194',
+        'dark-outline-variant': '#2A2F46',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.35px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-screen flex">
+
+  <!-- MOBILE DRAWER OVERLAY -->
+  <div id="mobile-drawer" hidden class="fixed inset-0 z-50 lg:hidden flex">
+    <div id="drawer-backdrop" class="fixed inset-0 bg-deep-navy/60"></div>
+    <aside class="relative z-10 w-64 min-h-screen bg-deep-navy text-dark-on-surface flex flex-col justify-between">
+      <div class="p-gutter-lg flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between">
+          <a href="../home-landing/HomeLanding.html" class="flex items-center gap-gutter-sm">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-dark-indigo text-highlight-cyan">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">auto_awesome</span>
+            </span>
+            <span class="flex flex-col">
+              <span class="font-headline text-title-md text-dark-on-surface leading-none">FestMate AI</span>
+              <span class="font-body text-label-sm text-dark-on-surface-variant">Organizer Portal</span>
+            </span>
+          </a>
+          <button id="close-drawer-btn" type="button" aria-label="Close navigation menu" class="p-gutter-xs rounded-md text-dark-on-surface-variant hover:text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <nav aria-label="Mobile organizer navigation" class="flex flex-col gap-gutter-xs">
+          <button type="button" onclick="switchOrgTab(&#39;overview&#39;); document.getElementById(&#39;mobile-drawer&#39;).hidden=true" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-light-accent text-light-on-accent text-left">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+            <span class="font-body text-label-lg">Overview</span>
+          </button>
+          <button type="button" onclick="switchOrgTab(&#39;analytics&#39;); document.getElementById(&#39;mobile-drawer&#39;).hidden=true" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo hover:text-dark-on-surface text-left">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">monitoring</span>
+            <span class="font-body text-label-lg">Analytics</span>
+          </button>
+          <a href="../manage-events/ManageEvents.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo hover:text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">event_note</span>
+            <span class="font-body text-label-lg">Manage &amp; Create Events</span>
+          </a>
+          <a href="../manage-events/ManageEvents.html#ai-studio" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo hover:text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-md text-highlight-cyan" aria-hidden="true">auto_fix_high</span>
+            <span class="font-body text-label-lg">AI Content Studio</span>
+          </a>
+          <a href="../participant-management/ParticipantManagement.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo hover:text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">groups</span>
+            <span class="font-body text-label-lg">Participants &amp; Attendance</span>
+          </a>
+        </nav>
+      </div>
+      <div class="p-gutter-lg border-t border-dark-outline-variant flex flex-col gap-gutter-sm">
+        <a href="../admin-dashboard/AdminDashboard.html" class="font-body text-label-md text-dark-on-surface-variant hover:text-dark-on-surface">Switch to Admin Portal</a>
+        <a href="../home-landing/HomeLanding.html" class="font-body text-label-md text-dark-on-surface-variant hover:text-dark-on-surface">Public Festival Site</a>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ORGANIZER SIDEBAR (DESKTOP) -->
+  <aside class="hidden lg:flex lg:flex-col lg:w-64 shrink-0 min-h-screen bg-deep-navy text-dark-on-surface border-r border-dark-outline-variant justify-between">
+    <div class="p-gutter-lg flex flex-col gap-gutter-xl">
+      <a href="../home-landing/HomeLanding.html" class="flex items-center gap-gutter-sm">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-dark-indigo text-highlight-cyan">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">auto_awesome</span>
+        </span>
+        <span class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-dark-on-surface leading-none">FestMate AI</span>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-dark-on-surface-variant">Organizer Portal</span>
+        </span>
+      </a>
+
+      <nav aria-label="Organizer navigation" class="flex flex-col gap-gutter-xs">
+        <button type="button" id="org-nav-overview" onclick="switchOrgTab(&#39;overview&#39;)" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-light-accent text-light-on-accent text-left">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">Overview</span>
+        </button>
+        <button type="button" id="org-nav-analytics" onclick="switchOrgTab(&#39;analytics&#39;)" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo hover:text-dark-on-surface transition-colors duration-state-change text-left">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">monitoring</span>
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">Analytics</span>
+        </button>
+        <a href="../manage-events/ManageEvents.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">event_note</span>
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">Manage &amp; Create Events</span>
+        </a>
+        <a href="../manage-events/ManageEvents.html#ai-studio" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md text-highlight-cyan" aria-hidden="true">auto_fix_high</span>
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">AI Content Studio</span>
+        </a>
+        <a href="../participant-management/ParticipantManagement.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">groups</span>
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">Participants &amp; Attendance</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="p-gutter-lg border-t border-dark-outline-variant flex flex-col gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-10 h-10 rounded-full bg-dark-indigo text-highlight-cyan flex items-center justify-center font-headline text-title-md">PM</div>
+        <div class="flex flex-col">
+          <span data-design-text-token="label-md" class="font-body text-label-md text-dark-on-surface">Prof.Mehta (Lead)</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Tech &amp; Innovation</span>
+        </div>
+      </div>
+      <div class="flex items-center justify-between pt-gutter-xs border-t border-dark-outline-variant">
+        <a href="../admin-dashboard/AdminDashboard.html" class="font-body text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface">Admin Portal</a>
+        <a href="../home-landing/HomeLanding.html" class="font-body text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface">Public Site</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <div class="flex-1 flex flex-col min-w-0">
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg min-h-16 py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-md min-w-0">
+        <button id="open-drawer-btn" type="button" aria-label="Open navigation menu" class="lg:hidden p-gutter-xs rounded-md border border-light-outline-variant text-light-primary shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+        <h1 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary truncate">Organizer Dashboard</h1>
+        <span data-design-text-token="label-md" class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-accent-container text-light-on-accent-container font-body text-label-md shrink-0">
+          <span>eMUlate 2027 • Sample Workspace</span>
+        </span>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <div class="inline-flex rounded-lg bg-light-surface-container p-1 border border-light-outline-variant" role="tablist" aria-label="Organizer dashboard views">
+          <button type="button" id="org-tab-overview" role="tab" aria-selected="true" onclick="switchOrgTab(&#39;overview&#39;)" class="px-gutter-sm sm:px-gutter-md py-gutter-xs rounded-md bg-light-surface-container-lowest text-light-primary font-body text-label-md shadow-sm">Overview</button>
+          <button type="button" id="org-tab-analytics" role="tab" aria-selected="false" onclick="switchOrgTab(&#39;analytics&#39;)" class="px-gutter-sm sm:px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary font-body text-label-md">Analytics</button>
+        </div>
+        <a href="../manage-events/ManageEvents.html#create" class="inline-flex items-center gap-gutter-xs px-gutter-sm sm:px-gutter-md py-gutter-sm rounded-md bg-light-accent text-light-on-accent font-body text-label-lg hover:opacity-95 transition-opacity">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+          <span class="hidden sm:inline">New Event</span>
+        </a>
+        <a href="../student-profile/StudentProfile.html#notifications" aria-label="Notifications" class="relative p-gutter-xs rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+          <span class="absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-emerald-brand"></span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1 p-gutter-lg max-w-7xl w-full mx-auto flex flex-col gap-gutter-xl">
+      <!-- OVERVIEW PANEL -->
+      <div id="org-panel-overview" class="flex flex-col gap-gutter-xl">
+      <!-- KPI METRIC CARDS -->
+      <section aria-label="Key Organizer Metrics" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Assigned Events</span>
+            <span class="material-symbols-outlined text-title-lg text-light-accent" aria-hidden="true">event_available</span>
+          </div>
+          <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">6</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">4 approved • 2 draft</p>
+        </article>
+
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Total Registrations</span>
+            <span class="material-symbols-outlined text-title-lg text-light-ai-violet" aria-hidden="true">how_to_reg</span>
+          </div>
+          <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">842</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-success-container bg-success-container px-gutter-xs py-0.5 rounded w-fit">+18% this week (sample)</p>
+        </article>
+
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Avg. Seat Fill Rate</span>
+            <span class="material-symbols-outlined text-title-lg text-light-accent" aria-hidden="true">pie_chart</span>
+          </div>
+          <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">84%</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">2 events near capacity</p>
+        </article>
+
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Check-in Readiness</span>
+            <span class="material-symbols-outlined text-title-lg text-light-accent" aria-hidden="true">qr_code_2</span>
+          </div>
+          <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">4 / 4</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">QR gates configured</p>
+        </article>
+      </section>
+
+      <!-- MAIN WORKSPACE GRID -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+        <!-- LEFT 8 COLS: MY MANAGED EVENTS + QUICK ANNOUNCEMENT -->
+        <div class="lg:col-span-8 flex flex-col gap-gutter-xl">
+          <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm flex-wrap">
+              <div>
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">My Active Events</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Track registration velocity and jump into participant or attendance tools.</p>
+              </div>
+              <a href="../manage-events/ManageEvents.html" class="font-body text-label-lg text-light-accent hover:underline">View all events</a>
+            </div>
+
+            <div class="flex flex-col divide-y divide-light-outline-variant">
+              <article class="py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-md">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBNeQTKQISqR26fpRKu8_zl8-QsyM5iHGa-UBS9GZ3-QOXRdqoQZiXTEhVi8QhhBPM0GLMtp1xE01To6lQflRzbJj-CbWE4s3l8XFS3EkJKSbwWSqtX9GV9a8jh3SkjqbzePPHxa05OlSihKEvQY_yfzXLSa56dqON7H5_0y0DiK7pCIe2RuCvtD5G88Mj8agRrcQ85UWEEdoKsvpDRKO6X61ZTz6A_Qax7WY6mhT-u-WQQnV-1us4m" alt="MU 24-Hr Hackathon" class="w-16 h-12 rounded-md object-cover shrink-0" data-stitch-original-src="9005a460da5dd4b8===../../images/event_hackathon.jpg">
+                  <div>
+                    <div class="flex items-center gap-gutter-xs flex-wrap">
+                      <h3 class="font-headline text-title-md text-light-primary">MU 24-Hr Hackathon</h3>
+                      <span class="px-gutter-xs py-0.5 rounded-full bg-success-container text-on-success-container font-body text-label-sm">Live</span>
+                    </div>
+                    <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Mar 14 • Central Auditorium • 312 / 350 seats</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-gutter-xs">
+                  <a href="../participant-management/ParticipantManagement.html" class="px-gutter-sm py-gutter-xs rounded-md border border-light-outline-variant font-body text-label-md text-light-primary hover:bg-light-surface-container">Participants</a>
+                  <a href="../participant-management/ParticipantManagement.html#attendance" class="px-gutter-sm py-gutter-xs rounded-md bg-light-accent text-light-on-accent font-body text-label-md">Check-in</a>
+                </div>
+              </article>
+
+              <article class="py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-md">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJ5cvh2LuRtLIoc-QfZFk30HrqrKsm0WWU_zk_hS2btX22tQbSB9VU8DhJ-pLkuV0IZHT19HxlTEY91IsDbnUSBKEotYbJSmVWpGyhMzLuMGFjr2IqDKKUVjFiSBUrpOQNIEL2AvDYOrI0uKJ66yL3E23iCxX5Gtryz0bh1AgySZl48MQiChu85Y4x2YcaJgbywiuk1rGDrMK9RYf1TaEMKi8W1olVSLlD4k-E0lle7h6SUJ-xg2-BG-uG" alt="GenAI Promptathon" class="w-16 h-12 rounded-md object-cover shrink-0" data-stitch-original-src="204cbee5c777c35c===../../images/event_ai_challenge.jpg">
+                  <div>
+                    <div class="flex items-center gap-gutter-xs flex-wrap">
+                      <h3 class="font-headline text-title-md text-light-primary">GenAI Promptathon</h3>
+                      <span class="px-gutter-xs py-0.5 rounded-full bg-success-container text-on-success-container font-body text-label-sm">Live</span>
+                    </div>
+                    <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Mar 15 • Innovation Lab B2 • 240 / 250 seats</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-gutter-xs">
+                  <a href="../participant-management/ParticipantManagement.html" class="px-gutter-sm py-gutter-xs rounded-md border border-light-outline-variant font-body text-label-md text-light-primary hover:bg-light-surface-container">Participants</a>
+                  <a href="../participant-management/ParticipantManagement.html#attendance" class="px-gutter-sm py-gutter-xs rounded-md bg-light-accent text-light-on-accent font-body text-label-md">Check-in</a>
+                </div>
+              </article>
+
+              <article class="py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-md">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBf9sQfLrdRW00O2Z3liU7kiTvKQ0WxdUijs0pt0mx-tmgQKUhw-ctmWq_h9H0jyttx3jCkIJm5t-wHhZeKb0CCwVM-p-Z7cxcLVa_63V8wgZot6zGeunWD1Lq6Qz1Q6YrslsmDn75lEpj9rD0nPo-RltP_D6Kte030UG97cKOk-WfAhWaLzGjurAI58xFKNGowGv568ncMNrKaCLNUoIiZYlVngCTZrQZI-d247ZYbPpKXmvTmRUtFUGxL9to" alt="Campus Founder Pitch" class="w-16 h-12 rounded-md object-cover shrink-0" data-stitch-original-src="5a3f6c5307b943e3===../../images/event_startup_pitch.jpg">
+                  <div>
+                    <div class="flex items-center gap-gutter-xs flex-wrap">
+                      <h3 class="font-headline text-title-md text-light-primary">Campus Founder Pitch</h3>
+                      <span class="px-gutter-xs py-0.5 rounded-full bg-warning-container text-on-warning-container font-body text-label-sm">Pending Approval</span>
+                    </div>
+                    <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Mar 16 • Seminar Hall 1 • 120 max seats</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-gutter-xs">
+                  <a href="../manage-events/ManageEvents.html#create" class="px-gutter-sm py-gutter-xs rounded-md border border-light-outline-variant font-body text-label-md text-light-primary hover:bg-light-surface-container">Edit Draft</a>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- QUICK ANNOUNCEMENT COMPOSER -->
+          <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">Broadcast Participant Update (Demo)</h2>
+              <a href="../manage-events/ManageEvents.html#ai-studio" class="inline-flex items-center gap-gutter-xs font-body text-label-md text-light-ai-violet hover:underline">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_awesome</span>
+                <span>Draft with AI</span>
+              </a>
+            </div>
+            <form id="announcement-form" class="flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div>
+                  <label for="announce-event" class="block font-body text-label-md text-light-on-surface mb-gutter-xs">Target Event</label>
+                  <select id="announce-event" class="w-full rounded-md border border-light-outline-variant bg-light-surface text-body-sm text-light-on-surface focus:outline-none focus-visible:ring-2 focus-visible:ring-light-accent">
+                    <option>MU 24-Hr Hackathon (312 participants)</option>
+                    <option>GenAI Promptathon (240 participants)</option>
+                    <option>All My Events (842 participants)</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="announce-channel" class="block font-body text-label-md text-light-on-surface mb-gutter-xs">Delivery Channel</label>
+                  <select id="announce-channel" class="w-full rounded-md border border-light-outline-variant bg-light-surface text-body-sm text-light-on-surface focus:outline-none focus-visible:ring-2 focus-visible:ring-light-accent">
+                    <option>In-App Notification + Email</option>
+                    <option>Push Alert Only</option>
+                  </select>
+                </div>
+              </div>
+              <div>
+                <label for="announce-msg" class="block font-body text-label-md text-light-on-surface mb-gutter-xs">Message</label>
+                <textarea id="announce-msg" rows="3" placeholder="e.g., Reminder: Bring your college ID card and laptop charger for Gate B check-in at 8:30 AM." class="w-full rounded-md border border-light-outline-variant bg-light-surface text-body-sm text-light-on-surface focus:outline-none focus-visible:ring-2 focus-visible:ring-light-accent"></textarea>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-md flex-wrap">
+                <span id="announce-status" role="status" class="font-body text-body-sm text-on-success-container" hidden>Sample announcement queued for preview.</span>
+                <button type="submit" class="ml-auto px-gutter-lg py-gutter-sm rounded-md bg-light-accent text-light-on-accent font-body text-label-lg hover:opacity-95">Send Update</button>
+              </div>
+            </form>
+          </section>
+        </div>
+
+        <!-- RIGHT 4 COLS: AI ASSISTANT CARD + OPERATIONAL CHECKLIST -->
+        <aside class="lg:col-span-4 flex flex-col gap-gutter-xl">
+          <section class="bg-deep-navy text-dark-on-surface rounded-lg p-gutter-lg flex flex-col gap-gutter-md border border-dark-outline-variant">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-9 h-9 rounded-md bg-dark-indigo text-highlight-cyan flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">auto_fix_high</span>
+              </span>
+              <div>
+                <h2 class="font-headline text-title-md text-dark-on-surface">AI Event Co-Pilot</h2>
+                <p class="font-body text-label-sm text-dark-on-surface-variant">Content &amp; Ops Helper</p>
+              </div>
+            </div>
+            <p class="font-body text-body-sm text-dark-on-surface-variant">Generate event descriptions, judging rubrics, and participant FAQ responses tailored for eMUlate 2027.</p>
+            <a href="../manage-events/ManageEvents.html#ai-studio" class="w-full text-center px-gutter-md py-gutter-sm rounded-md bg-light-accent text-light-on-accent font-body text-label-lg">Open AI Content Studio</a>
+          </section>
+
+          <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-primary">Pre-Fest Ops Checklist</h2>
+            <ul class="flex flex-col gap-gutter-sm">
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-on-success-container bg-success-container rounded-full p-0.5" aria-hidden="true">check</span>
+                <span class="font-body text-body-sm text-light-on-surface">Finalize Wi-Fi vouchers for Central Auditorium</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-on-success-container bg-success-container rounded-full p-0.5" aria-hidden="true">check</span>
+                <span class="font-body text-body-sm text-light-on-surface">Assign 4 volunteer QR scanners to Gate B</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-on-warning-container bg-warning-container rounded-full p-0.5" aria-hidden="true">schedule</span>
+                <span class="font-body text-body-sm text-light-on-surface">Confirm jury panel for Campus Founder Pitch</span>
+              </li>
+            </ul>
+          </section>
+        </aside>
+      </div>
+      </div>
+
+      <!-- ANALYTICS PANEL (MERGED FROM ORGANIZER ANALYTICS) -->
+      <div id="org-panel-analytics" hidden class="flex flex-col gap-gutter-xl">
+        <div class="flex items-center justify-between gap-gutter-md flex-wrap">
+          <div>
+            <h2 class="font-headline text-headline-md text-light-primary">Event Analytics (Sample)</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Conversion, AI referral attribution, and department-wise participation.</p>
+          </div>
+          <span class="font-body text-label-md text-light-on-surface-variant bg-light-surface-container px-gutter-sm py-gutter-xs rounded-md">Updated 5 mins ago</span>
+        </div>
+
+        <!-- KPI ROW -->
+        <section class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-lg">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg">
+            <p class="font-body text-label-md text-light-on-surface-variant">Page-to-Registration Conversion</p>
+            <p class="font-headline text-headline-lg text-light-primary tabular-nums mt-gutter-xs">28.4%</p>
+            <p class="font-body text-body-sm text-on-success-container mt-gutter-xs">+4.2% vs last week</p>
+          </article>
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg">
+            <p class="font-body text-label-md text-light-on-surface-variant">AI Assistant Referrals</p>
+            <p class="font-headline text-headline-lg text-light-primary tabular-nums mt-gutter-xs">196</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">23% of total signups</p>
+          </article>
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg">
+            <p class="font-body text-label-md text-light-on-surface-variant">Projected Day-1 Turnout</p>
+            <p class="font-headline text-headline-lg text-light-primary tabular-nums mt-gutter-xs">91%</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">Based on confirmation rate</p>
+          </article>
+        </section>
+
+        <!-- VISUAL BREAKDOWN -->
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <h3 class="font-headline text-title-lg text-light-primary">Registration Fill by Event</h3>
+            <div class="flex flex-col gap-gutter-md">
+              <div>
+                <div class="flex justify-between font-body text-body-sm mb-gutter-xs">
+                  <span class="text-light-primary">GenAI Promptathon</span>
+                  <span class="tabular-nums text-light-on-surface-variant">96% (240/250)</span>
+                </div>
+                <div class="w-full h-3 rounded-full bg-light-surface-container overflow-hidden">
+                  <div class="h-full bg-light-accent rounded-full" style="width:96%"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between font-body text-body-sm mb-gutter-xs">
+                  <span class="text-light-primary">MU 24-Hr Hackathon</span>
+                  <span class="tabular-nums text-light-on-surface-variant">89% (312/350)</span>
+                </div>
+                <div class="w-full h-3 rounded-full bg-light-surface-container overflow-hidden">
+                  <div class="h-full bg-light-accent rounded-full" style="width:89%"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between font-body text-body-sm mb-gutter-xs">
+                  <span class="text-light-primary">UI/UX Design Jam</span>
+                  <span class="tabular-nums text-light-on-surface-variant">72% (144/200)</span>
+                </div>
+                <div class="w-full h-3 rounded-full bg-light-surface-container overflow-hidden">
+                  <div class="h-full bg-light-ai-violet rounded-full" style="width:72%"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <h3 class="font-headline text-title-lg text-light-primary">Top Participating Departments</h3>
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between p-gutter-sm rounded-md bg-light-surface-container">
+                <span class="font-body text-body-md text-light-primary">Computer Engineering (CE)</span>
+                <span class="font-headline text-title-md text-light-accent tabular-nums">38%</span>
+              </div>
+              <div class="flex items-center justify-between p-gutter-sm rounded-md bg-light-surface-container">
+                <span class="font-body text-body-md text-light-primary">Information Technology (IT)</span>
+                <span class="font-headline text-title-md text-light-accent tabular-nums">29%</span>
+              </div>
+              <div class="flex items-center justify-between p-gutter-sm rounded-md bg-light-surface-container">
+                <span class="font-body text-body-md text-light-primary">BCA &amp; MCA</span>
+                <span class="font-headline text-title-md text-light-accent tabular-nums">19%</span>
+              </div>
+              <div class="flex items-center justify-between p-gutter-sm rounded-md bg-light-surface-container">
+                <span class="font-body text-body-md text-light-primary">Mechanical &amp; EC</span>
+                <span class="font-headline text-title-md text-light-accent tabular-nums">14%</span>
+              </div>
+            </div>
+          </article>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    const drawer = document.getElementById('mobile-drawer');
+    document.getElementById('open-drawer-btn').addEventListener('click', () => { drawer.hidden = false; });
+    document.getElementById('close-drawer-btn').addEventListener('click', () => { drawer.hidden = true; });
+    document.getElementById('drawer-backdrop').addEventListener('click', () => { drawer.hidden = true; });
+
+    document.getElementById('announcement-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const status = document.getElementById('announce-status');
+      status.hidden = false;
+    });
+
+    function switchOrgTab(tab) {
+      const isAnalytics = tab === 'analytics';
+      document.getElementById('org-panel-overview').hidden = isAnalytics;
+      document.getElementById('org-panel-analytics').hidden = !isAnalytics;
+
+      const ovBtn = document.getElementById('org-tab-overview');
+      const anBtn = document.getElementById('org-tab-analytics');
+      ovBtn.setAttribute('aria-selected', String(!isAnalytics));
+      anBtn.setAttribute('aria-selected', String(isAnalytics));
+
+      if (isAnalytics) {
+        anBtn.className = 'px-gutter-sm sm:px-gutter-md py-gutter-xs rounded-md bg-light-surface-container-lowest text-light-primary font-body text-label-md shadow-sm';
+        ovBtn.className = 'px-gutter-sm sm:px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary font-body text-label-md';
+      } else {
+        ovBtn.className = 'px-gutter-sm sm:px-gutter-md py-gutter-xs rounded-md bg-light-surface-container-lowest text-light-primary font-body text-label-md shadow-sm';
+        anBtn.className = 'px-gutter-sm sm:px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary font-body text-label-md';
+      }
+    }
+
+    function syncOrgHash() {
+      if (window.location.hash === '#analytics') switchOrgTab('analytics');
+      else switchOrgTab('overview');
+    }
+    window.addEventListener('hashchange', syncOrgHash);
+    syncOrgHash();
+  </script>
+
+
+</body></html>

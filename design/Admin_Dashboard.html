@@ -1,0 +1,540 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard — FestMate AI | eMUlate 2027</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="64c31f063f32b2af===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#10152B',
+        'dark-indigo': '#20264A',
+        'electric-blue': '#6366F1',
+        'ai-accent': '#8B5CF6',
+        'highlight-cyan': '#22D3EE',
+        'on-highlight-cyan': '#083344',
+        'emerald-brand': '#10B981',
+        'amber-brand': '#F59E0B',
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#064E3B',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'light-primary': '#10152B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DDE1FF',
+        'light-on-primary-container': '#10152B',
+        'light-secondary': '#20264A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DEE0FF',
+        'light-on-secondary-container': '#12183C',
+        'light-accent': '#4F46E5',
+        'light-on-accent': '#FFFFFF',
+        'light-accent-container': '#E1E0FF',
+        'light-on-accent-container': '#07006C',
+        'light-ai-violet': '#7C3AED',
+        'light-on-ai-violet': '#FFFFFF',
+        'light-ai-container': '#F3E8FF',
+        'light-on-ai-container': '#3B0764',
+        'light-surface': '#F7F8FC',
+        'light-on-surface': '#111827',
+        'light-on-surface-variant': '#46464D',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F0F8',
+        'light-surface-container': '#EFF1F5',
+        'light-surface-container-high': '#E3E1EA',
+        'light-outline': '#77767E',
+        'light-outline-variant': '#C7C5CD',
+        'dark-primary': '#DDE1FF',
+        'dark-on-primary': '#10152B',
+        'dark-primary-container': '#20264A',
+        'dark-on-primary-container': '#DDE1FF',
+        'dark-secondary': '#BEC4F1',
+        'dark-on-secondary': '#12183C',
+        'dark-accent': '#8083FF',
+        'dark-on-accent': '#07006C',
+        'dark-ai-violet': '#C4B5FD',
+        'dark-on-ai-violet': '#2E1065',
+        'dark-surface': '#0B1020',
+        'dark-on-surface': '#F9FAFB',
+        'dark-on-surface-variant': '#ABAAB2',
+        'dark-surface-container-lowest': '#0B1020',
+        'dark-surface-container-low': '#10152B',
+        'dark-surface-container': '#151A30',
+        'dark-surface-container-high': '#20264A',
+        'dark-outline': '#8F9194',
+        'dark-outline-variant': '#2A2F46',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.35px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-screen flex">
+
+  <!-- MOBILE DRAWER -->
+  <div id="mobile-drawer" hidden class="fixed inset-0 z-50 lg:hidden flex">
+    <div id="drawer-backdrop" class="fixed inset-0 bg-deep-navy/60"></div>
+    <aside class="relative z-10 w-64 min-h-screen bg-deep-navy text-dark-on-surface flex flex-col justify-between p-gutter-lg">
+      <div class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between">
+          <span class="font-headline text-title-md text-dark-on-surface">Admin Portal</span>
+          <button id="close-drawer-btn" type="button" aria-label="Close menu" class="p-gutter-xs text-dark-on-surface-variant">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <nav class="flex flex-col gap-gutter-xs">
+          <button type="button" onclick="switchAdminTab(&#39;overview&#39;); drawer.hidden = true;" class="admin-nav-mobile text-left px-gutter-md py-gutter-sm rounded-md bg-light-accent text-light-on-accent" data-tab="overview">Overview</button>
+          <button type="button" onclick="switchAdminTab(&#39;approvals&#39;); drawer.hidden = true;" class="admin-nav-mobile text-left px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo" data-tab="approvals">Event Approval</button>
+          <button type="button" onclick="switchAdminTab(&#39;users&#39;); drawer.hidden = true;" class="admin-nav-mobile text-left px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo" data-tab="users">User Management</button>
+          <button type="button" onclick="switchAdminTab(&#39;festival&#39;); drawer.hidden = true;" class="admin-nav-mobile text-left px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo" data-tab="festival">Festival Settings</button>
+        </nav>
+      </div>
+      <div class="pt-gutter-md border-t border-dark-outline-variant flex flex-col gap-gutter-xs">
+        <a href="../organizer-dashboard/OrganizerDashboard.html" class="font-body text-label-sm text-dark-on-surface-variant">Organizer Portal</a>
+        <a href="../home-landing/HomeLanding.html" class="font-body text-label-sm text-dark-on-surface-variant">Public Site</a>
+      </div>
+    </aside>
+  </div>
+
+  <!-- DESKTOP SIDEBAR -->
+  <aside class="hidden lg:flex lg:flex-col lg:w-64 shrink-0 min-h-screen bg-deep-navy text-dark-on-surface border-r border-dark-outline-variant justify-between">
+    <div class="p-gutter-lg flex flex-col gap-gutter-xl">
+      <a href="../home-landing/HomeLanding.html" class="flex items-center gap-gutter-sm">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-dark-indigo text-highlight-cyan">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">admin_panel_settings</span>
+        </span>
+        <span class="flex flex-col">
+          <span class="font-headline text-title-md text-dark-on-surface leading-none">FestMate AI</span>
+          <span class="font-body text-label-sm text-dark-on-surface-variant">Admin Portal</span>
+        </span>
+      </a>
+
+      <nav aria-label="Admin navigation" class="flex flex-col gap-gutter-xs">
+        <button type="button" onclick="switchAdminTab(&#39;overview&#39;)" data-tab="overview" class="admin-nav-desktop flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-light-accent text-light-on-accent text-left">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+          <span class="font-body text-label-lg">Overview</span>
+        </button>
+        <button type="button" onclick="switchAdminTab(&#39;approvals&#39;)" data-tab="approvals" class="admin-nav-desktop flex items-center justify-between px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo hover:text-dark-on-surface text-left">
+          <span class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">fact_check</span>
+            <span class="font-body text-label-lg">Event Approval</span>
+          </span>
+          <span class="px-gutter-xs py-0.5 rounded-full bg-warning-container text-on-warning-container font-body text-label-sm tabular-nums">5</span>
+        </button>
+        <button type="button" onclick="switchAdminTab(&#39;users&#39;)" data-tab="users" class="admin-nav-desktop flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo hover:text-dark-on-surface text-left">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">manage_accounts</span>
+          <span class="font-body text-label-lg">User Management</span>
+        </button>
+        <button type="button" onclick="switchAdminTab(&#39;festival&#39;)" data-tab="festival" class="admin-nav-desktop flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo hover:text-dark-on-surface text-left">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">celebration</span>
+          <span class="font-body text-label-lg">Festival Settings</span>
+        </button>
+      </nav>
+    </div>
+
+    <div class="p-gutter-lg border-t border-dark-outline-variant flex flex-col gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-10 h-10 rounded-full bg-dark-indigo text-highlight-cyan flex items-center justify-center font-headline text-title-md">DR</div>
+        <div class="flex flex-col">
+          <span class="font-body text-label-md text-dark-on-surface">Dr. R. Joshi</span>
+          <span class="font-body text-body-sm text-dark-on-surface-variant">University Admin</span>
+        </div>
+      </div>
+      <div class="flex items-center justify-between pt-gutter-xs border-t border-dark-outline-variant">
+        <a href="../organizer-dashboard/OrganizerDashboard.html" class="font-body text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface">Organizer Portal</a>
+        <a href="../home-landing/HomeLanding.html" class="font-body text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface">Public Site</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <div class="flex-1 flex flex-col min-w-0">
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <button id="open-drawer-btn" type="button" aria-label="Open menu" class="lg:hidden p-gutter-xs rounded-md border border-light-outline-variant text-light-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+        <h1 class="font-headline text-title-lg text-light-primary">Admin Console</h1>
+      </div>
+      <div class="inline-flex rounded-lg bg-light-surface-container p-1 border border-light-outline-variant overflow-x-auto" role="tablist" aria-label="Admin console views">
+        <button type="button" id="adm-tab-overview" role="tab" aria-selected="true" onclick="switchAdminTab(&#39;overview&#39;)" class="px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-lowest text-light-primary font-body text-label-md shadow-sm whitespace-nowrap">Overview</button>
+        <button type="button" id="adm-tab-approvals" role="tab" aria-selected="false" onclick="switchAdminTab(&#39;approvals&#39;)" class="px-gutter-sm py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary font-body text-label-md whitespace-nowrap">Approvals</button>
+        <button type="button" id="adm-tab-users" role="tab" aria-selected="false" onclick="switchAdminTab(&#39;users&#39;)" class="px-gutter-sm py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary font-body text-label-md whitespace-nowrap">Users</button>
+        <button type="button" id="adm-tab-festival" role="tab" aria-selected="false" onclick="switchAdminTab(&#39;festival&#39;)" class="px-gutter-sm py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary font-body text-label-md whitespace-nowrap">Festival</button>
+      </div>
+    </header>
+
+    <main class="flex-1 p-gutter-lg max-w-7xl w-full mx-auto flex flex-col gap-gutter-xl">
+      <!-- OVERVIEW PANEL -->
+      <div id="adm-panel-overview" class="flex flex-col gap-gutter-xl">
+      <!-- KPI CARDS -->
+      <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-md text-light-on-surface-variant">Total Festival Users</span>
+          <p class="font-headline text-headline-lg text-light-primary tabular-nums">4,280</p>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Students, Faculty &amp; Guests</span>
+        </article>
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-md text-light-on-surface-variant">Approved Events</span>
+          <p class="font-headline text-headline-lg text-light-primary tabular-nums">48</p>
+          <span class="font-body text-body-sm text-on-success-container bg-success-container px-gutter-xs py-0.5 rounded w-fit">Across 8 departments</span>
+        </article>
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-md text-light-on-surface-variant">Pending Approvals</span>
+          <p class="font-headline text-headline-lg text-light-primary tabular-nums">5</p>
+          <button type="button" onclick="switchAdminTab(&#39;approvals&#39;)" class="text-left font-body text-label-md text-light-accent hover:underline">Review queue →</button>
+        </article>
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-md text-light-on-surface-variant">Platform Registrations</span>
+          <p class="font-headline text-headline-lg text-light-primary tabular-nums">11,450</p>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Sample cumulative count</span>
+        </article>
+      </section>
+
+      <!-- GOVERNANCE GRID -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+        <section class="lg:col-span-8 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 class="font-headline text-title-lg text-light-primary">Recent Approval Requests</h2>
+            <button type="button" onclick="switchAdminTab(&#39;approvals&#39;)" class="font-body text-label-lg text-light-accent hover:underline">Open Approval Queue</button>
+          </div>
+          <div class="divide-y divide-light-outline-variant">
+            <div class="py-gutter-md flex items-center justify-between gap-gutter-md">
+              <div>
+                <p class="font-headline text-title-md text-light-primary">Campus Founder Pitch</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Submitted by Prof. Mehta • Seminar Hall 1 • Mar 16</p>
+              </div>
+              <span class="px-gutter-sm py-0.5 rounded-full bg-warning-container text-on-warning-container font-body text-label-sm">Pending</span>
+            </div>
+            <div class="py-gutter-md flex items-center justify-between gap-gutter-md">
+              <div>
+                <p class="font-headline text-title-md text-light-primary">Autonomous Drone Obstacle Run</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Submitted by Robotics Club • Main Ground • Mar 15</p>
+              </div>
+              <span class="px-gutter-sm py-0.5 rounded-full bg-warning-container text-on-warning-container font-body text-label-sm">Pending</span>
+            </div>
+            <div class="py-gutter-md flex items-center justify-between gap-gutter-md">
+              <div>
+                <p class="font-headline text-title-md text-light-primary">Acoustic Night Finals</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Submitted by Cultural Committee • Amphitheatre • Mar 16</p>
+              </div>
+              <span class="px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-body text-label-sm">Approved</span>
+            </div>
+          </div>
+        </section>
+
+        <aside class="lg:col-span-4 flex flex-col gap-gutter-lg">
+          <section class="bg-deep-navy text-dark-on-surface rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-title-md text-dark-on-surface">Active Festival</h2>
+            <p class="font-headline text-headline-md text-highlight-cyan">eMUlate 2027</p>
+            <p class="font-body text-body-sm text-dark-on-surface-variant tabular-nums">Mar 14 – Mar 16, 2027 • Rajkot Campus</p>
+            <button type="button" onclick="switchAdminTab(&#39;festival&#39;)" class="w-full text-center px-gutter-md py-gutter-sm rounded-md bg-light-accent text-light-on-accent font-body text-label-lg">Manage Festival Settings</button>
+          </section>
+        </aside>
+      </div>
+      </div>
+
+      <!-- EVENT APPROVAL PANEL (MERGED FROM EVENT APPROVAL) -->
+      <div id="adm-panel-approvals" hidden class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between gap-gutter-md flex-wrap">
+          <div>
+            <h2 class="font-headline text-headline-md text-light-primary">Event Approval Queue</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Review venue &amp; clash checks before publishing to the student catalog.</p>
+          </div>
+          <span class="font-body text-label-md text-light-on-surface-variant">Click Approve or Request Changes (Demo)</span>
+        </div>
+
+        <article class="approval-card bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-sm flex-wrap">
+              <h3 class="font-headline text-title-lg text-light-primary">Campus Founder Pitch</h3>
+              <span class="approval-badge px-gutter-sm py-0.5 rounded-full bg-warning-container text-on-warning-container font-body text-label-sm">Pending Review</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Submitted by Prof. Mehta (Entrepreneurship Cell) • Mar 16 • Seminar Hall 1 • 120 seats</p>
+            <p class="font-body text-body-sm text-light-on-surface">Venue &amp; time slot verified: no schedule clash detected.</p>
+          </div>
+          <div class="flex items-center gap-gutter-sm shrink-0">
+            <button type="button" class="btn-reject px-gutter-md py-gutter-xs rounded-md border border-light-outline-variant font-body text-label-md text-light-primary hover:bg-light-surface-container">Request Changes</button>
+            <button type="button" class="btn-approve px-gutter-md py-gutter-xs rounded-md bg-light-accent text-light-on-accent font-body text-label-md">Approve Event</button>
+          </div>
+        </article>
+
+        <article class="approval-card bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-sm flex-wrap">
+              <h3 class="font-headline text-title-lg text-light-primary">Autonomous Drone Obstacle Run</h3>
+              <span class="approval-badge px-gutter-sm py-0.5 rounded-full bg-warning-container text-on-warning-container font-body text-label-sm">Pending Review</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Submitted by Robotics Club • Mar 15 • Main Ground • 80 seats</p>
+            <p class="font-body text-body-sm text-light-on-surface">Requires safety perimeter clearance from Campus Ops.</p>
+          </div>
+          <div class="flex items-center gap-gutter-sm shrink-0">
+            <button type="button" class="btn-reject px-gutter-md py-gutter-xs rounded-md border border-light-outline-variant font-body text-label-md text-light-primary hover:bg-light-surface-container">Request Changes</button>
+            <button type="button" class="btn-approve px-gutter-md py-gutter-xs rounded-md bg-light-accent text-light-on-accent font-body text-label-md">Approve Event</button>
+          </div>
+        </article>
+      </div>
+
+      <!-- USER MANAGEMENT PANEL (MERGED FROM USER MANAGEMENT) -->
+      <div id="adm-panel-users" hidden class="flex flex-col gap-gutter-lg">
+        <div>
+          <h2 class="font-headline text-headline-md text-light-primary">User &amp; Role Directory (Sample)</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant">Filter students, faculty organizers, and platform administrators.</p>
+        </div>
+
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-xs flex-wrap">
+            <button type="button" data-role="all" class="role-tab px-gutter-md py-gutter-xs rounded-md bg-light-accent text-light-on-accent font-body text-label-md">All</button>
+            <button type="button" data-role="student" class="role-tab px-gutter-md py-gutter-xs rounded-md bg-light-surface-container text-light-on-surface font-body text-label-md">Students</button>
+            <button type="button" data-role="organizer" class="role-tab px-gutter-md py-gutter-xs rounded-md bg-light-surface-container text-light-on-surface font-body text-label-md">Organizers</button>
+            <button type="button" data-role="admin" class="role-tab px-gutter-md py-gutter-xs rounded-md bg-light-surface-container text-light-on-surface font-body text-label-md">Admins</button>
+          </div>
+          <div class="relative w-full sm:w-64">
+            <span class="material-symbols-outlined absolute left-3 top-2.5 text-title-md text-light-on-surface-variant pointer-events-none" aria-hidden="true">search</span>
+            <input id="user-search" type="search" placeholder="Search users..." aria-label="Search users" class="w-full pl-9 pr-gutter-sm py-gutter-xs rounded-md border border-light-outline-variant bg-light-surface text-body-sm text-light-on-surface focus:outline-none focus-visible:ring-2 focus-visible:ring-light-accent">
+          </div>
+        </section>
+
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-surface-container border-b border-light-outline-variant">
+                <tr>
+                  <th class="px-gutter-lg py-gutter-sm font-body text-label-md text-light-on-surface-variant">Name</th>
+                  <th class="px-gutter-md py-gutter-sm font-body text-label-md text-light-on-surface-variant">Email</th>
+                  <th class="px-gutter-md py-gutter-sm font-body text-label-md text-light-on-surface-variant">Department</th>
+                  <th class="px-gutter-md py-gutter-sm font-body text-label-md text-light-on-surface-variant">Role</th>
+                  <th class="px-gutter-lg py-gutter-sm font-body text-label-md text-light-on-surface-variant text-right">Status</th>
+                </tr>
+              </thead>
+              <tbody id="users-tbody" class="divide-y divide-light-outline-variant">
+                <tr data-role="student" data-search="aarav patel aarav.patel@marwadiuniversity.ac.in ce">
+                  <td class="px-gutter-lg py-gutter-md font-headline text-title-md text-light-primary">Aarav Patel</td>
+                  <td class="px-gutter-md py-gutter-md font-body text-body-sm text-light-on-surface-variant">aarav.patel@marwadiuniversity.ac.in</td>
+                  <td class="px-gutter-md py-gutter-md font-body text-body-sm text-light-on-surface">Computer Engineering</td>
+                  <td class="px-gutter-md py-gutter-md font-body text-label-md text-light-primary">Student</td>
+                  <td class="px-gutter-lg py-gutter-md text-right"><span class="px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-body text-label-sm">Active</span></td>
+                </tr>
+                <tr data-role="organizer" data-search="prof. mehta mehta.lead@marwadiuniversity.ac.in innovation">
+                  <td class="px-gutter-lg py-gutter-md font-headline text-title-md text-light-primary">Prof. Mehta</td>
+                  <td class="px-gutter-md py-gutter-md font-body text-body-sm text-light-on-surface-variant">mehta.lead@marwadiuniversity.ac.in</td>
+                  <td class="px-gutter-md py-gutter-md font-body text-body-sm text-light-on-surface">Tech &amp; Innovation</td>
+                  <td class="px-gutter-md py-gutter-md font-body text-label-md text-light-accent">Organizer</td>
+                  <td class="px-gutter-lg py-gutter-md text-right"><span class="px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-body text-label-sm">Active</span></td>
+                </tr>
+                <tr data-role="admin" data-search="dr. r. joshi r.joshi@marwadiuniversity.ac.in administration">
+                  <td class="px-gutter-lg py-gutter-md font-headline text-title-md text-light-primary">Dr. R. Joshi</td>
+                  <td class="px-gutter-md py-gutter-md font-body text-body-sm text-light-on-surface-variant">r.joshi@marwadiuniversity.ac.in</td>
+                  <td class="px-gutter-md py-gutter-md font-body text-body-sm text-light-on-surface">Administration</td>
+                  <td class="px-gutter-md py-gutter-md font-body text-label-md text-light-ai-violet">Admin</td>
+                  <td class="px-gutter-lg py-gutter-md text-right"><span class="px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-body text-label-sm">Active</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+
+      <!-- FESTIVAL SETTINGS PANEL (MERGED FROM FESTIVAL MANAGEMENT) -->
+      <div id="adm-panel-festival" hidden class="flex flex-col gap-gutter-xl">
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between flex-wrap gap-gutter-sm">
+            <div>
+              <h2 class="font-headline text-title-lg text-light-primary">eMUlate 2027 — Edition Settings</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Marwadi University, Rajkot, Gujarat</p>
+            </div>
+            <span class="px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-body text-label-sm">Active Edition</span>
+          </div>
+
+          <form id="fest-config-form" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <div>
+              <label for="fest-name" class="block font-body text-label-md text-light-on-surface mb-gutter-xs">Festival Name</label>
+              <input id="fest-name" type="text" value="eMUlate 2027" class="w-full rounded-md border border-light-outline-variant bg-light-surface text-body-md text-light-on-surface focus:outline-none focus-visible:ring-2 focus-visible:ring-light-accent">
+            </div>
+            <div>
+              <label for="fest-dates" class="block font-body text-label-md text-light-on-surface mb-gutter-xs">Festival Dates</label>
+              <input id="fest-dates" type="text" value="Mar 14 – Mar 16, 2027" class="w-full rounded-md border border-light-outline-variant bg-light-surface text-body-md text-light-on-surface tabular-nums focus:outline-none focus-visible:ring-2 focus-visible:ring-light-accent">
+            </div>
+            <div>
+              <label for="fest-reg-status" class="block font-body text-label-md text-light-on-surface mb-gutter-xs">Registration Window</label>
+              <select id="fest-reg-status" class="w-full rounded-md border border-light-outline-variant bg-light-surface text-body-md text-light-on-surface focus:outline-none focus-visible:ring-2 focus-visible:ring-light-accent">
+                <option>Open for All Students</option>
+                <option>Internal MU Students Only</option>
+                <option>Closed</option>
+              </select>
+            </div>
+            <div>
+              <label for="fest-ai-mode" class="block font-body text-label-md text-light-on-surface mb-gutter-xs">FestMate AI Assistant</label>
+              <select id="fest-ai-mode" class="w-full rounded-md border border-light-outline-variant bg-light-surface text-body-md text-light-on-surface focus:outline-none focus-visible:ring-2 focus-visible:ring-light-accent">
+                <option>Enabled (Public + Student Portal)</option>
+                <option>Student Portal Only</option>
+              </select>
+            </div>
+            <div class="sm:col-span-2 flex items-center justify-between pt-gutter-sm">
+              <span id="fest-save-status" role="status" hidden class="font-body text-body-sm text-on-success-container">Festival configuration updated (demo preview).</span>
+              <button type="submit" class="ml-auto px-gutter-lg py-gutter-sm rounded-md bg-light-accent text-light-on-accent font-body text-label-lg">Save Settings</button>
+            </div>
+          </form>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    const drawer = document.getElementById('mobile-drawer');
+    document.getElementById('open-drawer-btn').addEventListener('click', () => { drawer.hidden = false; });
+    document.getElementById('close-drawer-btn').addEventListener('click', () => { drawer.hidden = true; });
+    document.getElementById('drawer-backdrop').addEventListener('click', () => { drawer.hidden = true; });
+
+    function switchAdminTab(tab) {
+      const target = ['overview', 'approvals', 'users', 'festival'].includes(tab) ? tab : 'overview';
+      ['overview', 'approvals', 'users', 'festival'].forEach((k) => {
+        document.getElementById(`adm-panel-${k}`).hidden = k !== target;
+        const t = document.getElementById(`adm-tab-${k}`);
+        const active = k === target;
+        t.setAttribute('aria-selected', String(active));
+        t.className = active
+          ? 'px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-lowest text-light-primary font-body text-label-md shadow-sm whitespace-nowrap'
+          : 'px-gutter-sm py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary font-body text-label-md whitespace-nowrap';
+      });
+
+      document.querySelectorAll('.admin-nav-desktop').forEach((btn) => {
+        const active = btn.dataset.tab === target;
+        const isApprovals = btn.dataset.tab === 'approvals';
+        btn.className = active
+          ? `admin-nav-desktop flex ${isApprovals ? 'items-center justify-between' : 'items-center gap-gutter-sm'} px-gutter-md py-gutter-sm rounded-md bg-light-accent text-light-on-accent text-left`
+          : `admin-nav-desktop flex ${isApprovals ? 'items-center justify-between' : 'items-center gap-gutter-sm'} px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo hover:text-dark-on-surface text-left`;
+      });
+
+      document.querySelectorAll('.admin-nav-mobile').forEach((btn) => {
+        const active = btn.dataset.tab === target;
+        btn.className = active
+          ? 'admin-nav-mobile text-left px-gutter-md py-gutter-sm rounded-md bg-light-accent text-light-on-accent'
+          : 'admin-nav-mobile text-left px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-indigo';
+      });
+    }
+
+    function syncAdminHash() {
+      const h = window.location.hash.replace('#', '');
+      if (['approvals', 'users', 'festival'].includes(h)) switchAdminTab(h);
+      else switchAdminTab('overview');
+    }
+    window.addEventListener('hashchange', syncAdminHash);
+    syncAdminHash();
+
+    document.querySelectorAll('.approval-card').forEach((card) => {
+      const badge = card.querySelector('.approval-badge');
+      card.querySelector('.btn-approve').addEventListener('click', () => {
+        badge.textContent = 'Approved';
+        badge.className = 'approval-badge px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-body text-label-sm';
+      });
+      card.querySelector('.btn-reject').addEventListener('click', () => {
+        badge.textContent = 'Changes Requested';
+        badge.className = 'approval-badge px-gutter-sm py-0.5 rounded-full bg-error-container text-on-error-container font-body text-label-sm';
+      });
+    });
+
+    let activeRole = 'all';
+    const filterUsers = () => {
+      const q = document.getElementById('user-search').value.trim().toLowerCase();
+      document.querySelectorAll('#users-tbody tr').forEach((tr) => {
+        const matchRole = activeRole === 'all' || tr.dataset.role === activeRole;
+        const matchText = !q || tr.dataset.search.includes(q);
+        tr.hidden = !(matchRole && matchText);
+      });
+    };
+
+    document.querySelectorAll('.role-tab').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeRole = btn.dataset.role;
+        document.querySelectorAll('.role-tab').forEach((b) => {
+          b.className = 'role-tab px-gutter-md py-gutter-xs rounded-md bg-light-surface-container text-light-on-surface font-body text-label-md';
+        });
+        btn.className = 'role-tab px-gutter-md py-gutter-xs rounded-md bg-light-accent text-light-on-accent font-body text-label-md';
+        filterUsers();
+      });
+    });
+
+    document.getElementById('user-search').addEventListener('input', filterUsers);
+
+    document.getElementById('fest-config-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('fest-save-status').hidden = false;
+    });
+  </script>
+
+</body></html>
